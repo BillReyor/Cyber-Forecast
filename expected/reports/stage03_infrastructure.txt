@@ -1,0 +1,44 @@
+200,000 draws per scenario. Per US adult, per year.
+
+=== Internet / mobile / cloud (down 4h+)
+                                             2025  first-order  with reactions
+  chance adult is hit (median)                20%          42%             52%
+    80% interval                            4-51%       14-74%          18-86%
+  hours lost per adult (mean)                2.85         6.19            9.02
+  P(event: 10%+ of adults, 4h+)               54%          77%             83%
+
+=== Banking / payments (down 4h+)
+                                             2025  first-order  with reactions
+  chance adult is hit (median)                18%          32%             39%
+    80% interval                            6-38%       13-59%          16-71%
+  hours lost per adult (mean)                2.57         4.96            6.91
+  P(event: 10%+ of adults, 4h+)               24%          40%             47%
+
+=== Drinking water (notice or supply loss)
+                                             2025  first-order  with reactions
+  chance adult is hit (mean)               0.010%       0.114%          0.137%
+    i.e. about 1 in                        10,086          881             733
+  hours lost per adult (mean)                0.00         0.05            0.06
+  P(event: 100,000+ people)                    6%          36%             39%
+
+=== Electricity (cyber/software-caused)
+                                             2025  first-order  with reactions
+  chance adult is hit (mean)               0.000%       0.020%          0.022%
+    i.e. about 1 in                             -        5,105           4,609
+  hours lost per adult (mean)                0.00         0.00            0.00
+  P(event: 100,000+ people)                    0%          10%             11%
+  P(any cyber-caused outage event)             0%          18%             20%
+
+=== Fuel (shortage at the pump)
+                                             2025  first-order  with reactions
+  chance adult is hit (mean)               0.285%       0.542%          0.798%
+    i.e. about 1 in                           351          185             125
+  hours lost per adult (mean)                0.31         0.59            0.88
+  P(event: 1M+ people)                        14%          23%             27%
+
+=== Across sectors
+  2025            adult loses at least one of the five: median 38% (80% 18-64%) | water/power/fuel: mean 0.29% | hours lost 5.7 | P(large water/power/fuel event) 19% | P(national internet AND banking event same year) 13%
+  first-order     adult loses at least one of the five: median 64% (80% 36-87%) | water/power/fuel: mean 0.67% | hours lost 11.8 | P(large water/power/fuel event) 56% | P(national internet AND banking event same year) 32%
+  with reactions  adult loses at least one of the five: median 73% (80% 42-95%) | water/power/fuel: mean 0.95% | hours lost 16.9 | P(large water/power/fuel event) 60% | P(national internet AND banking event same year) 41%
+
+Context, all causes (EIA): the average US electricity customer had 1.5 interruptions and 11 hours without power in 2024; about 2 hours a year excluding major events.

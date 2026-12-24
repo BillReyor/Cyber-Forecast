@@ -1,0 +1,33 @@
+200,000 draws per scenario. Per US adult, per year.
+
+=== 2025
+  banking   down 4h+: alone 18%  ->  with cascades 24% (80% 10-43%)
+  internet  down 4h+: alone 20%  ->  with cascades 20% (80% 4-51%)
+  fuel      affected:  alone 1 in 349  ->  with cascades 1 in 349
+  water     affected:  alone 1 in 10,055  ->  with cascades 1 in 10,055
+  at least one of five: alone 38%  ->  with cascades 42%
+  P(national internet/cloud event that also cuts payments for 2%+ of adults): 49%
+  P(power event, 100k+ people, taking down 3+ services): 0%   4+: 0%   all five: 0.0%
+
+=== first-order
+  banking   down 4h+: alone 32%  ->  with cascades 42% (80% 21-67%)
+  internet  down 4h+: alone 42%  ->  with cascades 42% (80% 14-74%)
+  fuel      affected:  alone 1 in 187  ->  with cascades 1 in 184
+  water     affected:  alone 1 in 879  ->  with cascades 1 in 870
+  at least one of five: alone 64%  ->  with cascades 68%
+  P(national internet/cloud event that also cuts payments for 2%+ of adults): 73%
+  P(power event, 100k+ people, taking down 3+ services): 10%   4+: 6%   all five: 1.4%
+
+=== with reactions
+  banking   down 4h+: alone 39%  ->  with cascades 50% (80% 25-80%)
+  internet  down 4h+: alone 52%  ->  with cascades 52% (80% 18-86%)
+  fuel      affected:  alone 1 in 127  ->  with cascades 1 in 125
+  water     affected:  alone 1 in 732  ->  with cascades 1 in 726
+  at least one of five: alone 73%  ->  with cascades 77%
+  P(national internet/cloud event that also cuts payments for 2%+ of adults): 79%
+  P(power event, 100k+ people, taking down 3+ services): 11%   4+: 7%   all five: 1.5%
+
+If a cyber- or software-caused power outage happens (forecast-year durations):
+  payments and fuel pumps fail at once for most people affected; 66% of events last 4+ hours
+  mobile service is lost in 63% of events (outage outlasts the batteries)
+  water is affected in 13% of events (outage outlasts towers and plant backup)

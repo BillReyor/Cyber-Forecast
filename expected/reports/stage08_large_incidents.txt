@@ -1,0 +1,32 @@
+
+=== 2025: incidents per year (weighted means) and chance of at least one
+  chain                   all major    large  P(>=1 large)  3x larger   P(>=1)  largest tier   P(>=1)  large & >7 days   thresholds
+  Blood supply                 0.80     0.71           46%       0.28      23%         0.014     1.4%              32%   10M / 30M / 100M people
+  Medical devices              0.75     0.30           25%       0.09       8%         0.028     2.7%              19%   10% / 25% / 40% of procedures
+  Medicines                    0.89     0.21           19%       0.05       5%         0.017     1.7%              11%   34M / 100M / 200M people
+  Food distribution            1.19     0.55           39%       0.14      13%         0.014     1.4%              26%   10M / 30M / 85M people
+  Pay                          0.31     0.17           14%       0.05       5%         0.019     1.8%              14%   5M / 14M / 24M workers
+  Refrigeration attacks        0.02     0.01            1%       0.00       0%         0.000     0.0%               0%   1,000 / 4,000 / 10,000 stores
+  Any of the six               3.96     1.94           83%       0.61      44%         0.092     8.7%              69%
+  number of large incidents in the year:  0: 17%  1: 27%  2: 25%  3: 17%  4+: 14%
+
+=== next: incidents per year (weighted means) and chance of at least one
+  chain                   all major    large  P(>=1 large)  3x larger   P(>=1)  largest tier   P(>=1)  large & >7 days   thresholds
+  Blood supply                 1.84     1.63           70%       0.67      44%         0.035     3.4%              51%   10M / 30M / 100M people
+  Medical devices              3.59     1.46           59%       0.40      27%         0.106     9.6%              50%   10% / 25% / 40% of procedures
+  Medicines                    1.88     0.48           35%       0.14      12%         0.047     4.4%              22%   34M / 100M / 200M people
+  Food distribution            2.39     1.07           58%       0.29      23%         0.035     3.4%              41%   10M / 30M / 85M people
+  Pay                          0.65     0.33           25%       0.09       8%         0.039     3.8%              25%   5M / 14M / 24M workers
+  Refrigeration attacks        1.38     0.34           26%       0.05       5%         0.010     1.0%               1%   1,000 / 4,000 / 10,000 stores
+  Any of the six              11.73     5.30           98%       1.64      74%         0.271    23.4%              91%
+  number of large incidents in the year:  0: 2%  1: 7%  2: 11%  3: 14%  4+: 66%
+
+Next year: expected large incidents 5.30. If fewer happened (events thinned at random):
+  rates x0.5: chance of at least one large incident 88%; of a 3x-larger one 52%
+  rates x0.25: chance of at least one large incident 69%; of a 3x-larger one 32%
+  without Blood supply          : 94%
+  without Medical devices       : 95%
+  without Medicines             : 97%
+  without Food distribution     : 95%
+  without Pay                   : 98%
+  without Refrigeration attacks : 98%

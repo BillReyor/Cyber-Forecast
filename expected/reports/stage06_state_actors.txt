@@ -1,0 +1,23 @@
+200,000 draws, stage-5 calibration weights. Year to Nov 2027, per US adult.
+
+Regime weights assumed (weighted mean): de-escalation 20%, simmer 47%, flare-up 30%, crisis 2.4%
+
+                                               No state activity     De-escalation            Simmer          Flare-up            Crisis          Weighted
+  Water notice or supply loss                         1 in 4,969          1 in 933          1 in 442              1.0%              4.3%          1 in 179
+  Cyber-caused power outage                          1 in 25,088       1 in 16,686        1 in 9,706        1 in 3,085              5.3%          1 in 670
+  Fuel shortage                                         1 in 171          1 in 175          1 in 171          1 in 130              5.3%          1 in 132
+  Any of water, power, fuel                             1 in 164          1 in 146          1 in 122              1.8%             13.7%              1.4%
+  Banking down 4h+ (with cascade)                            48%               47%               47%               51%               54%               49%
+  Internet down 4h+                                          47%               47%               48%               48%               51%               48%
+  Hours without water/power/fuel (mean)                     0.66              0.67              0.74              1.35             14.17              1.27
+  P(large water, power or fuel event)                        34%               55%               68%               93%              100%               74%
+  P(power event reaching 100k+ people)                        2%                4%                6%               19%               76%               11%
+  P(multi-sector event, 1%+ of population)                  0.0%              0.0%              0.0%              0.0%             71.5%              1.8%
+  At least one serious harm                                36.6%             36.7%             36.8%             37.5%             54.3%             37.3%
+
+If the crisis regime occurs:
+  share of US population in affected regions: median 9% (80% interval 3-30%)
+  chance an adult loses water, power or fuel: 13.7%; hours without them per adult, averaged over everyone: 14.2
+
+State-linked share of expected hours without water, power or fuel: 47%
+Chance of a large water, power or fuel event: 34% without state activity, 74% with it

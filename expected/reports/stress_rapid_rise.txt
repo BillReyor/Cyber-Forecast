@@ -1,0 +1,31 @@
+Headline harm (stage 7 basis), year to Nov 2027 and Nov 2028
+  central                                               32.9% (24-49)   35.6%   breach 1.75x  outage 1.59x  scam  9.7%  ATO 12.2%  s.outage  9.7%  card 27.5%
+  cash-out limit breaks (pass-through = 1)              38.0% (28-54)   42.3%   breach 3.94x  outage 1.59x  scam 11.3%  ATO 16.5%  s.outage  9.7%  card 37.2%
+    and stolen data is fully used (fraud elasticity 1)  57.7% (40-88)   69.3%   breach 3.94x  outage 1.59x  scam 17.1%  ATO 37.6%  s.outage  9.7%  card 85.3%
+  scams triple in a year                                53.6% (43-67)   99.4%   breach 1.75x  outage 1.59x  scam 29.1%  ATO 21.1%  s.outage  9.7%  card 27.5%
+  every extra patch breaks as much as the last          45.7% (29-75)   45.2%   breach 1.75x  outage 4.93x  scam  9.7%  ATO 12.2%  s.outage 26.4%  card 27.5%
+  all three: cash-out, scams x3, outages                69.8% (54-88)   99.7%   breach 3.94x  outage 4.93x  scam 33.8%  ATO 28.6%  s.outage 26.4%  card 37.2%
+  all four: + stolen data fully used                    90.3% (71-100)  100.0%   breach 3.94x  outage 4.93x  scam 51.2%  ATO 65.1%  s.outage 26.4%  card 85.3%
+
+Chance the model already gives to a rapid rise (year to Nov 2027):
+  harm >= 40%: 25%
+  harm >= 50%: 8%
+  harm >= 60%: 3%
+  rise in points: median 11.7, 90th pct 19.7, 95th 22.8; chance rise >= 20 points: 9%
+
+What separates the draws where harm rises most (rank correlation with the rise):
+  outage growth                +0.47
+    patch load                 +0.35
+    load sensitivity           +0.28
+  baseline outage exposure     +0.35
+  scam growth                  +0.43
+  breach growth                +0.49
+    pass-through               +0.31
+    fraud elasticity           +0.17
+  attack index                 +0.42
+  care growth                  +0.32
+
+Stage 8, year to Nov 2027: central headline 33.8%, supply-chain serious 0.84%, disrupted 10.2%
+  no alternative supplier for anyone:        headline 37.1%, serious 3.88%, disrupted 12.2%
+  outages three times as long:               headline 35.0%, serious 1.90%, disrupted 14.7%
+  both (everyone short at once, for longer): headline 42.0%, serious 9.91%, disrupted 18.4%

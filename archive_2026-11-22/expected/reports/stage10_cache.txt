@@ -1,0 +1,7 @@
+saved stage10_cache.npz
+supply check (largest gap vs the recency run, per period): {'2025': 0.0, 'ytd': 0.0, 'next': 0.0, 'after': 0.0}
+2025 headline median 21.4%
+ytd headline median 26.8%
+next headline median 36.4%
+after headline median 42.9%
+2025 with as-delivered supply rates: 21.4%

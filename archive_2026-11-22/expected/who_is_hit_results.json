@@ -1,0 +1,2278 @@
+{
+ "periods": {
+  "2025": "2025",
+  "next": "year to Nov 2027",
+  "after": "year to Nov 2028"
+ },
+ "national": {
+  "2025": {
+   "any": [
+    21.35,
+    16.31,
+    31.51
+   ],
+   "nocush": [
+    25.22,
+    18.91,
+    38.01
+   ],
+   "cush": [
+    19.06,
+    14.7,
+    27.75
+   ],
+   "hit_nocush": [
+    9.33,
+    7.0,
+    14.06
+   ],
+   "z": [
+    37.0,
+    37.0,
+    37.0
+   ],
+   "two": [
+    2.52,
+    1.43,
+    5.78
+   ],
+   "exp": [
+    0.241,
+    0.178,
+    0.38
+   ],
+   "model_headline": [
+    21.41,
+    16.33,
+    31.61
+   ]
+  },
+  "next": {
+   "any": [
+    36.19,
+    25.81,
+    55.73
+   ],
+   "nocush": [
+    42.12,
+    29.89,
+    63.86
+   ],
+   "cush": [
+    32.76,
+    23.34,
+    51.3
+   ],
+   "hit_nocush": [
+    15.58,
+    11.06,
+    23.63
+   ],
+   "z": [
+    37.0,
+    37.0,
+    37.0
+   ],
+   "two": [
+    7.71,
+    3.73,
+    20.15
+   ],
+   "exp": [
+    0.452,
+    0.299,
+    0.826
+   ],
+   "model_headline": [
+    36.39,
+    25.88,
+    56.23
+   ]
+  },
+  "after": {
+   "any": [
+    42.69,
+    27.45,
+    72.13
+   ],
+   "nocush": [
+    48.98,
+    31.48,
+    79.82
+   ],
+   "cush": [
+    39.0,
+    25.0,
+    68.25
+   ],
+   "hit_nocush": [
+    18.12,
+    11.65,
+    29.53
+   ],
+   "z": [
+    37.0,
+    37.0,
+    37.0
+   ],
+   "two": [
+    11.02,
+    4.25,
+    37.07
+   ],
+   "exp": [
+    0.561,
+    0.322,
+    1.303
+   ],
+   "model_headline": [
+    42.93,
+    27.51,
+    72.83
+   ]
+  }
+ },
+ "income": {
+  "2025": {
+   "Under $25,000": {
+    "any": [
+     23.82,
+     17.96,
+     35.64
+    ],
+    "nocush": [
+     25.08,
+     18.84,
+     37.86
+    ],
+    "cush": [
+     18.99,
+     14.62,
+     27.68
+    ],
+    "hit_nocush": [
+     19.7,
+     14.79,
+     29.9
+    ],
+    "z": [
+     78.94,
+     74.36,
+     83.87
+    ],
+    "two": [
+     3.13,
+     1.73,
+     7.41
+    ],
+    "exp": [
+     0.273,
+     0.198,
+     0.442
+    ]
+   },
+   "$25,000-49,999": {
+    "any": [
+     22.77,
+     17.36,
+     33.6
+    ],
+    "nocush": [
+     25.53,
+     19.2,
+     38.28
+    ],
+    "cush": [
+     19.23,
+     14.85,
+     27.96
+    ],
+    "hit_nocush": [
+     14.36,
+     10.75,
+     21.54
+    ],
+    "z": [
+     56.4,
+     52.5,
+     60.37
+    ],
+    "two": [
+     2.88,
+     1.63,
+     6.63
+    ],
+    "exp": [
+     0.259,
+     0.191,
+     0.413
+    ]
+   },
+   "$50,000-99,999": {
+    "any": [
+     21.2,
+     16.18,
+     31.3
+    ],
+    "nocush": [
+     25.06,
+     18.74,
+     37.87
+    ],
+    "cush": [
+     18.98,
+     14.6,
+     27.69
+    ],
+    "hit_nocush": [
+     9.05,
+     6.75,
+     13.73
+    ],
+    "z": [
+     36.33,
+     33.18,
+     39.35
+    ],
+    "two": [
+     2.48,
+     1.41,
+     5.67
+    ],
+    "exp": [
+     0.239,
+     0.177,
+     0.378
+    ]
+   },
+   "$100,000 or more": {
+    "any": [
+     19.79,
+     15.2,
+     28.77
+    ],
+    "nocush": [
+     25.21,
+     18.92,
+     37.95
+    ],
+    "cush": [
+     19.08,
+     14.71,
+     27.76
+    ],
+    "hit_nocush": [
+     2.81,
+     1.73,
+     4.42
+    ],
+    "z": [
+     11.14,
+     7.51,
+     14.44
+    ],
+    "two": [
+     2.13,
+     1.23,
+     4.69
+    ],
+    "exp": [
+     0.221,
+     0.165,
+     0.341
+    ]
+   }
+  },
+  "next": {
+   "Under $25,000": {
+    "any": [
+     40.09,
+     28.33,
+     60.95
+    ],
+    "nocush": [
+     41.91,
+     29.73,
+     63.74
+    ],
+    "cush": [
+     32.61,
+     23.23,
+     51.23
+    ],
+    "hit_nocush": [
+     33.06,
+     23.3,
+     50.63
+    ],
+    "z": [
+     78.94,
+     74.36,
+     83.87
+    ],
+    "two": [
+     9.52,
+     4.52,
+     24.59
+    ],
+    "exp": [
+     0.514,
+     0.334,
+     0.949
+    ]
+   },
+   "$25,000-49,999": {
+    "any": [
+     38.45,
+     27.39,
+     58.56
+    ],
+    "nocush": [
+     42.48,
+     30.24,
+     64.07
+    ],
+    "cush": [
+     33.02,
+     23.59,
+     51.53
+    ],
+    "hit_nocush": [
+     24.0,
+     16.93,
+     36.21
+    ],
+    "z": [
+     56.4,
+     52.5,
+     60.37
+    ],
+    "two": [
+     8.8,
+     4.23,
+     22.64
+    ],
+    "exp": [
+     0.489,
+     0.321,
+     0.895
+    ]
+   },
+   "$50,000-99,999": {
+    "any": [
+     36.0,
+     25.57,
+     55.51
+    ],
+    "nocush": [
+     41.84,
+     29.7,
+     63.76
+    ],
+    "cush": [
+     32.61,
+     23.24,
+     51.25
+    ],
+    "hit_nocush": [
+     15.14,
+     10.64,
+     23.19
+    ],
+    "z": [
+     36.33,
+     33.18,
+     39.35
+    ],
+    "two": [
+     7.61,
+     3.66,
+     20.05
+    ],
+    "exp": [
+     0.449,
+     0.296,
+     0.824
+    ]
+   },
+   "$100,000 or more": {
+    "any": [
+     33.81,
+     24.13,
+     52.57
+    ],
+    "nocush": [
+     42.07,
+     29.89,
+     63.8
+    ],
+    "cush": [
+     32.78,
+     23.36,
+     51.29
+    ],
+    "hit_nocush": [
+     4.61,
+     2.8,
+     7.58
+    ],
+    "z": [
+     11.14,
+     7.51,
+     14.44
+    ],
+    "two": [
+     6.58,
+     3.22,
+     17.33
+    ],
+    "exp": [
+     0.414,
+     0.277,
+     0.749
+    ]
+   }
+  },
+  "after": {
+   "Under $25,000": {
+    "any": [
+     46.82,
+     30.06,
+     76.99
+    ],
+    "nocush": [
+     48.81,
+     31.33,
+     79.78
+    ],
+    "cush": [
+     38.9,
+     24.92,
+     68.08
+    ],
+    "hit_nocush": [
+     38.53,
+     24.76,
+     62.96
+    ],
+    "z": [
+     78.94,
+     74.36,
+     83.87
+    ],
+    "two": [
+     13.4,
+     5.1,
+     43.88
+    ],
+    "exp": [
+     0.634,
+     0.358,
+     1.494
+    ]
+   },
+   "$25,000-49,999": {
+    "any": [
+     44.96,
+     29.06,
+     74.67
+    ],
+    "nocush": [
+     49.41,
+     31.85,
+     80.1
+    ],
+    "cush": [
+     39.25,
+     25.24,
+     68.56
+    ],
+    "hit_nocush": [
+     27.82,
+     17.82,
+     45.0
+    ],
+    "z": [
+     56.4,
+     52.5,
+     60.37
+    ],
+    "two": [
+     12.34,
+     4.78,
+     40.82
+    ],
+    "exp": [
+     0.601,
+     0.344,
+     1.406
+    ]
+   },
+   "$50,000-99,999": {
+    "any": [
+     42.44,
+     27.26,
+     71.99
+    ],
+    "nocush": [
+     48.78,
+     31.26,
+     79.69
+    ],
+    "cush": [
+     38.84,
+     24.86,
+     68.14
+    ],
+    "hit_nocush": [
+     17.65,
+     11.24,
+     28.82
+    ],
+    "z": [
+     36.33,
+     33.18,
+     39.35
+    ],
+    "two": [
+     10.91,
+     4.17,
+     36.95
+    ],
+    "exp": [
+     0.558,
+     0.319,
+     1.298
+    ]
+   },
+   "$100,000 or more": {
+    "any": [
+     40.16,
+     25.77,
+     69.29
+    ],
+    "nocush": [
+     48.97,
+     31.46,
+     79.74
+    ],
+    "cush": [
+     39.01,
+     25.04,
+     68.19
+    ],
+    "hit_nocush": [
+     5.32,
+     3.02,
+     9.17
+    ],
+    "z": [
+     11.14,
+     7.51,
+     14.44
+    ],
+    "two": [
+     9.52,
+     3.68,
+     33.37
+    ],
+    "exp": [
+     0.515,
+     0.298,
+     1.2
+    ]
+   }
+  }
+ },
+ "race": {
+  "2025": {
+   "White": {
+    "any": [
+     20.39,
+     15.52,
+     30.17
+    ],
+    "nocush": [
+     24.62,
+     18.33,
+     37.5
+    ],
+    "cush": [
+     18.74,
+     14.37,
+     27.46
+    ],
+    "hit_nocush": [
+     6.8,
+     5.05,
+     10.31
+    ],
+    "z": [
+     27.59,
+     26.64,
+     28.52
+    ],
+    "two": [
+     2.28,
+     1.29,
+     5.25
+    ],
+    "exp": [
+     0.228,
+     0.169,
+     0.362
+    ]
+   },
+   "Black": {
+    "any": [
+     23.33,
+     17.75,
+     34.36
+    ],
+    "nocush": [
+     25.8,
+     19.41,
+     38.29
+    ],
+    "cush": [
+     19.37,
+     14.94,
+     28.1
+    ],
+    "hit_nocush": [
+     15.8,
+     11.88,
+     23.45
+    ],
+    "z": [
+     61.29,
+     59.26,
+     63.45
+    ],
+    "two": [
+     3.03,
+     1.71,
+     6.9
+    ],
+    "exp": [
+     0.267,
+     0.196,
+     0.424
+    ]
+   },
+   "Hispanic": {
+    "any": [
+     23.11,
+     17.62,
+     33.71
+    ],
+    "nocush": [
+     25.94,
+     19.64,
+     38.61
+    ],
+    "cush": [
+     19.47,
+     15.04,
+     28.16
+    ],
+    "hit_nocush": [
+     14.29,
+     10.82,
+     21.22
+    ],
+    "z": [
+     55.13,
+     53.26,
+     57.13
+    ],
+    "two": [
+     2.97,
+     1.69,
+     6.71
+    ],
+    "exp": [
+     0.264,
+     0.194,
+     0.416
+    ]
+   },
+   "Asian": {
+    "any": [
+     21.77,
+     16.88,
+     31.25
+    ],
+    "nocush": [
+     26.98,
+     20.55,
+     39.35
+    ],
+    "cush": [
+     20.12,
+     15.67,
+     28.71
+    ],
+    "hit_nocush": [
+     6.35,
+     4.77,
+     9.32
+    ],
+    "z": [
+     23.53,
+     21.87,
+     25.19
+    ],
+    "two": [
+     2.62,
+     1.54,
+     5.67
+    ],
+    "exp": [
+     0.246,
+     0.185,
+     0.377
+    ]
+   },
+   "Other or multiracial": {
+    "any": [
+     21.99,
+     16.73,
+     32.44
+    ],
+    "nocush": [
+     25.31,
+     18.99,
+     38.05
+    ],
+    "cush": [
+     19.15,
+     14.71,
+     27.98
+    ],
+    "hit_nocush": [
+     11.53,
+     8.31,
+     17.68
+    ],
+    "z": [
+     45.92,
+     38.1,
+     53.73
+    ],
+    "two": [
+     2.69,
+     1.51,
+     6.13
+    ],
+    "exp": [
+     0.249,
+     0.183,
+     0.394
+    ]
+   }
+  },
+  "next": {
+   "White": {
+    "any": [
+     34.78,
+     24.6,
+     54.2
+    ],
+    "nocush": [
+     41.29,
+     29.03,
+     63.26
+    ],
+    "cush": [
+     32.25,
+     22.88,
+     50.93
+    ],
+    "hit_nocush": [
+     11.39,
+     7.99,
+     17.46
+    ],
+    "z": [
+     27.59,
+     26.64,
+     28.52
+    ],
+    "two": [
+     7.03,
+     3.35,
+     18.77
+    ],
+    "exp": [
+     0.43,
+     0.283,
+     0.789
+    ]
+   },
+   "Black": {
+    "any": [
+     39.12,
+     27.98,
+     59.14
+    ],
+    "nocush": [
+     42.69,
+     30.54,
+     64.38
+    ],
+    "cush": [
+     33.21,
+     23.7,
+     51.68
+    ],
+    "hit_nocush": [
+     26.12,
+     18.72,
+     39.43
+    ],
+    "z": [
+     61.29,
+     59.26,
+     63.45
+    ],
+    "two": [
+     9.1,
+     4.41,
+     23.27
+    ],
+    "exp": [
+     0.499,
+     0.329,
+     0.912
+    ]
+   },
+   "Hispanic": {
+    "any": [
+     38.78,
+     27.76,
+     58.7
+    ],
+    "nocush": [
+     42.99,
+     30.74,
+     64.52
+    ],
+    "cush": [
+     33.37,
+     23.92,
+     51.98
+    ],
+    "hit_nocush": [
+     23.65,
+     16.95,
+     35.36
+    ],
+    "z": [
+     55.13,
+     53.26,
+     57.13
+    ],
+    "two": [
+     8.95,
+     4.35,
+     22.65
+    ],
+    "exp": [
+     0.494,
+     0.326,
+     0.895
+    ]
+   },
+   "Asian": {
+    "any": [
+     36.71,
+     26.6,
+     55.2
+    ],
+    "nocush": [
+     44.23,
+     32.13,
+     65.51
+    ],
+    "cush": [
+     34.23,
+     24.79,
+     52.57
+    ],
+    "hit_nocush": [
+     10.4,
+     7.5,
+     15.4
+    ],
+    "z": [
+     23.53,
+     21.87,
+     25.19
+    ],
+    "two": [
+     7.91,
+     3.97,
+     19.76
+    ],
+    "exp": [
+     0.46,
+     0.31,
+     0.816
+    ]
+   },
+   "Other or multiracial": {
+    "any": [
+     37.27,
+     26.57,
+     57.1
+    ],
+    "nocush": [
+     42.26,
+     30.02,
+     63.81
+    ],
+    "cush": [
+     32.94,
+     23.41,
+     51.54
+    ],
+    "hit_nocush": [
+     19.29,
+     13.23,
+     30.06
+    ],
+    "z": [
+     45.92,
+     38.1,
+     53.73
+    ],
+    "two": [
+     8.22,
+     3.96,
+     21.52
+    ],
+    "exp": [
+     0.469,
+     0.31,
+     0.864
+    ]
+   }
+  },
+  "after": {
+   "White": {
+    "any": [
+     41.15,
+     26.25,
+     71.01
+    ],
+    "nocush": [
+     48.05,
+     30.69,
+     79.35
+    ],
+    "cush": [
+     38.45,
+     24.46,
+     67.84
+    ],
+    "hit_nocush": [
+     13.28,
+     8.48,
+     21.87
+    ],
+    "z": [
+     27.59,
+     26.64,
+     28.52
+    ],
+    "two": [
+     10.14,
+     3.84,
+     35.35
+    ],
+    "exp": [
+     0.534,
+     0.305,
+     1.249
+    ]
+   },
+   "Black": {
+    "any": [
+     45.85,
+     29.6,
+     75.51
+    ],
+    "nocush": [
+     49.75,
+     32.22,
+     80.1
+    ],
+    "cush": [
+     39.49,
+     25.34,
+     68.68
+    ],
+    "hit_nocush": [
+     30.56,
+     19.72,
+     49.36
+    ],
+    "z": [
+     61.29,
+     59.26,
+     63.45
+    ],
+    "two": [
+     12.91,
+     4.97,
+     41.78
+    ],
+    "exp": [
+     0.618,
+     0.352,
+     1.437
+    ]
+   },
+   "Hispanic": {
+    "any": [
+     45.37,
+     29.51,
+     75.2
+    ],
+    "nocush": [
+     50.14,
+     32.43,
+     80.65
+    ],
+    "cush": [
+     39.76,
+     25.66,
+     68.89
+    ],
+    "hit_nocush": [
+     27.55,
+     17.92,
+     44.62
+    ],
+    "z": [
+     55.13,
+     53.26,
+     57.13
+    ],
+    "two": [
+     12.59,
+     4.95,
+     41.29
+    ],
+    "exp": [
+     0.609,
+     0.351,
+     1.425
+    ]
+   },
+   "Asian": {
+    "any": [
+     43.3,
+     28.07,
+     72.46
+    ],
+    "nocush": [
+     51.84,
+     33.5,
+     81.56
+    ],
+    "cush": [
+     40.74,
+     26.3,
+     69.79
+    ],
+    "hit_nocush": [
+     12.13,
+     7.91,
+     19.16
+    ],
+    "z": [
+     23.53,
+     21.87,
+     25.19
+    ],
+    "two": [
+     11.36,
+     4.44,
+     37.39
+    ],
+    "exp": [
+     0.572,
+     0.33,
+     1.307
+    ]
+   },
+   "Other or multiracial": {
+    "any": [
+     43.77,
+     28.16,
+     73.36
+    ],
+    "nocush": [
+     49.28,
+     31.71,
+     79.94
+    ],
+    "cush": [
+     39.11,
+     25.1,
+     68.44
+    ],
+    "hit_nocush": [
+     22.42,
+     14.08,
+     37.0
+    ],
+    "z": [
+     45.92,
+     38.1,
+     53.73
+    ],
+    "two": [
+     11.62,
+     4.47,
+     38.81
+    ],
+    "exp": [
+     0.58,
+     0.332,
+     1.351
+    ]
+   }
+  }
+ },
+ "towns": {
+  "Hartford": {
+   "town": "Hartford",
+   "adults": 93580,
+   "median_household_income": 46411,
+   "low_income_rate": 0.488,
+   "share_white": 0.151,
+   "share_black": 0.338,
+   "share_latino": 0.445,
+   "share_other": 0.066,
+   "no_cushion_survey": 0.516,
+   "no_cushion_income": 0.529,
+   "transport_insecure": 0.293,
+   "not_very_good_health": 0.553,
+   "no_vehicle_households": 0.306,
+   "water": "MDC",
+   "mdc": "member",
+   "no_cushion_share": 0.523,
+   "any_harm_2025": 0.229,
+   "any_harm_2027": 0.385,
+   "any_harm_2027_low": 0.276,
+   "any_harm_2027_high": 0.583,
+   "any_harm_2028": 0.452,
+   "hit_no_cushion_2027": 0.225,
+   "hit_no_cushion_2027_low": 0.16,
+   "hit_no_cushion_2027_high": 0.338,
+   "hit_no_cushion_2025": 0.135,
+   "harms_per_adult_2027": 0.49,
+   "hit_twice_2027": 0.088,
+   "adults_hit_2027": 36028,
+   "adults_hit_no_cushion_2027": 21024
+  },
+  "New Britain": {
+   "town": "New Britain",
+   "adults": 57908,
+   "median_household_income": 58613,
+   "low_income_rate": 0.388,
+   "share_white": 0.403,
+   "share_black": 0.103,
+   "share_latino": 0.418,
+   "share_other": 0.076,
+   "no_cushion_survey": 0.433,
+   "no_cushion_income": 0.455,
+   "transport_insecure": 0.226,
+   "not_very_good_health": 0.544,
+   "no_vehicle_households": 0.153,
+   "water": "City of New Britain",
+   "mdc": "no",
+   "no_cushion_share": 0.446,
+   "any_harm_2025": 0.222,
+   "any_harm_2027": 0.374,
+   "any_harm_2027_low": 0.267,
+   "any_harm_2027_high": 0.572,
+   "any_harm_2028": 0.44,
+   "hit_no_cushion_2027": 0.189,
+   "hit_no_cushion_2027_low": 0.135,
+   "hit_no_cushion_2027_high": 0.285,
+   "hit_no_cushion_2025": 0.114,
+   "harms_per_adult_2027": 0.472,
+   "hit_twice_2027": 0.083,
+   "adults_hit_2027": 21658,
+   "adults_hit_no_cushion_2027": 10937
+  },
+  "East Hartford": {
+   "town": "East Hartford",
+   "adults": 39886,
+   "median_household_income": 70778,
+   "low_income_rate": 0.335,
+   "share_white": 0.296,
+   "share_black": 0.221,
+   "share_latino": 0.401,
+   "share_other": 0.083,
+   "no_cushion_survey": 0.423,
+   "no_cushion_income": 0.406,
+   "transport_insecure": 0.192,
+   "not_very_good_health": 0.514,
+   "no_vehicle_households": 0.121,
+   "water": "MDC",
+   "mdc": "member",
+   "no_cushion_share": 0.411,
+   "any_harm_2025": 0.22,
+   "any_harm_2027": 0.372,
+   "any_harm_2027_low": 0.265,
+   "any_harm_2027_high": 0.568,
+   "any_harm_2028": 0.438,
+   "hit_no_cushion_2027": 0.177,
+   "hit_no_cushion_2027_low": 0.126,
+   "hit_no_cushion_2027_high": 0.268,
+   "hit_no_cushion_2025": 0.107,
+   "harms_per_adult_2027": 0.468,
+   "hit_twice_2027": 0.082,
+   "adults_hit_2027": 14851,
+   "adults_hit_no_cushion_2027": 7065
+  },
+  "Manchester": {
+   "town": "Manchester",
+   "adults": 47697,
+   "median_household_income": 86840,
+   "low_income_rate": 0.263,
+   "share_white": 0.532,
+   "share_black": 0.144,
+   "share_latino": 0.16,
+   "share_other": 0.164,
+   "no_cushion_survey": 0.365,
+   "no_cushion_income": 0.353,
+   "transport_insecure": 0.181,
+   "not_very_good_health": 0.484,
+   "no_vehicle_households": 0.071,
+   "water": "Town of Manchester; CT Water",
+   "mdc": "part",
+   "no_cushion_share": 0.356,
+   "any_harm_2025": 0.214,
+   "any_harm_2027": 0.363,
+   "any_harm_2027_low": 0.259,
+   "any_harm_2027_high": 0.559,
+   "any_harm_2028": 0.428,
+   "hit_no_cushion_2027": 0.152,
+   "hit_no_cushion_2027_low": 0.108,
+   "hit_no_cushion_2027_high": 0.231,
+   "hit_no_cushion_2025": 0.092,
+   "harms_per_adult_2027": 0.454,
+   "hit_twice_2027": 0.078,
+   "adults_hit_2027": 17301,
+   "adults_hit_no_cushion_2027": 7250
+  },
+  "Bristol": {
+   "town": "Bristol",
+   "adults": 49100,
+   "median_household_income": 79076,
+   "low_income_rate": 0.246,
+   "share_white": 0.618,
+   "share_black": 0.073,
+   "share_latino": 0.21,
+   "share_other": 0.099,
+   "no_cushion_survey": 0.37,
+   "no_cushion_income": 0.357,
+   "transport_insecure": 0.146,
+   "not_very_good_health": 0.475,
+   "no_vehicle_households": 0.076,
+   "water": "City of Bristol",
+   "mdc": "no",
+   "no_cushion_share": 0.361,
+   "any_harm_2025": 0.213,
+   "any_harm_2027": 0.362,
+   "any_harm_2027_low": 0.258,
+   "any_harm_2027_high": 0.557,
+   "any_harm_2028": 0.427,
+   "hit_no_cushion_2027": 0.154,
+   "hit_no_cushion_2027_low": 0.109,
+   "hit_no_cushion_2027_high": 0.233,
+   "hit_no_cushion_2025": 0.092,
+   "harms_per_adult_2027": 0.452,
+   "hit_twice_2027": 0.077,
+   "adults_hit_2027": 17768,
+   "adults_hit_no_cushion_2027": 7549
+  },
+  "Enfield": {
+   "town": "Enfield",
+   "adults": 33335,
+   "median_household_income": 90404,
+   "low_income_rate": 0.201,
+   "share_white": 0.753,
+   "share_black": 0.047,
+   "share_latino": 0.112,
+   "share_other": 0.087,
+   "no_cushion_survey": 0.384,
+   "no_cushion_income": 0.319,
+   "transport_insecure": 0.152,
+   "not_very_good_health": 0.519,
+   "no_vehicle_households": 0.06,
+   "water": "CT Water; Hazardville Water",
+   "mdc": "no",
+   "no_cushion_share": 0.345,
+   "any_harm_2025": 0.212,
+   "any_harm_2027": 0.36,
+   "any_harm_2027_low": 0.255,
+   "any_harm_2027_high": 0.556,
+   "any_harm_2028": 0.425,
+   "hit_no_cushion_2027": 0.148,
+   "hit_no_cushion_2027_low": 0.103,
+   "hit_no_cushion_2027_high": 0.227,
+   "hit_no_cushion_2025": 0.089,
+   "harms_per_adult_2027": 0.45,
+   "hit_twice_2027": 0.076,
+   "adults_hit_2027": 12012,
+   "adults_hit_no_cushion_2027": 4918
+  },
+  "Bloomfield": {
+   "town": "Bloomfield",
+   "adults": 18782,
+   "median_household_income": 98725,
+   "low_income_rate": 0.126,
+   "share_white": 0.307,
+   "share_black": 0.516,
+   "share_latino": 0.084,
+   "share_other": 0.094,
+   "no_cushion_survey": 0.359,
+   "no_cushion_income": 0.275,
+   "transport_insecure": 0.12,
+   "not_very_good_health": 0.414,
+   "no_vehicle_households": 0.091,
+   "water": "MDC",
+   "mdc": "member",
+   "no_cushion_share": 0.312,
+   "any_harm_2025": 0.212,
+   "any_harm_2027": 0.36,
+   "any_harm_2027_low": 0.257,
+   "any_harm_2027_high": 0.551,
+   "any_harm_2028": 0.425,
+   "hit_no_cushion_2027": 0.134,
+   "hit_no_cushion_2027_low": 0.093,
+   "hit_no_cushion_2027_high": 0.209,
+   "hit_no_cushion_2025": 0.081,
+   "harms_per_adult_2027": 0.448,
+   "hit_twice_2027": 0.076,
+   "adults_hit_2027": 6758,
+   "adults_hit_no_cushion_2027": 2512
+  },
+  "Windsor Locks": {
+   "town": "Windsor Locks",
+   "adults": 10242,
+   "median_household_income": 81205,
+   "low_income_rate": 0.243,
+   "share_white": 0.703,
+   "share_black": 0.086,
+   "share_latino": 0.099,
+   "share_other": 0.112,
+   "no_cushion_survey": 0.281,
+   "no_cushion_income": 0.353,
+   "transport_insecure": 0.085,
+   "not_very_good_health": 0.502,
+   "no_vehicle_households": 0.094,
+   "water": "CT Water; MDC (part)",
+   "mdc": "part",
+   "no_cushion_share": 0.327,
+   "any_harm_2025": 0.21,
+   "any_harm_2027": 0.357,
+   "any_harm_2027_low": 0.254,
+   "any_harm_2027_high": 0.551,
+   "any_harm_2028": 0.42,
+   "hit_no_cushion_2027": 0.133,
+   "hit_no_cushion_2027_low": 0.089,
+   "hit_no_cushion_2027_high": 0.207,
+   "hit_no_cushion_2025": 0.08,
+   "harms_per_adult_2027": 0.445,
+   "hit_twice_2027": 0.075,
+   "adults_hit_2027": 3656,
+   "adults_hit_no_cushion_2027": 1364
+  },
+  "Windsor": {
+   "town": "Windsor",
+   "adults": 23800,
+   "median_household_income": 104725,
+   "low_income_rate": 0.169,
+   "share_white": 0.439,
+   "share_black": 0.333,
+   "share_latino": 0.104,
+   "share_other": 0.124,
+   "no_cushion_survey": 0.305,
+   "no_cushion_income": 0.288,
+   "transport_insecure": 0.148,
+   "not_very_good_health": 0.424,
+   "no_vehicle_households": 0.045,
+   "water": "MDC",
+   "mdc": "member",
+   "no_cushion_share": 0.295,
+   "any_harm_2025": 0.21,
+   "any_harm_2027": 0.356,
+   "any_harm_2027_low": 0.255,
+   "any_harm_2027_high": 0.548,
+   "any_harm_2028": 0.421,
+   "hit_no_cushion_2027": 0.125,
+   "hit_no_cushion_2027_low": 0.089,
+   "hit_no_cushion_2027_high": 0.192,
+   "hit_no_cushion_2025": 0.076,
+   "harms_per_adult_2027": 0.443,
+   "hit_twice_2027": 0.075,
+   "adults_hit_2027": 8484,
+   "adults_hit_no_cushion_2027": 2983
+  },
+  "Plainville": {
+   "town": "Plainville",
+   "adults": 14817,
+   "median_household_income": 84343,
+   "low_income_rate": 0.192,
+   "share_white": 0.78,
+   "share_black": 0.019,
+   "share_latino": 0.111,
+   "share_other": 0.09,
+   "no_cushion_survey": 0.345,
+   "no_cushion_income": 0.32,
+   "transport_insecure": 0.073,
+   "not_very_good_health": 0.458,
+   "no_vehicle_households": 0.056,
+   "water": "Valley Water; New Britain",
+   "mdc": "no",
+   "no_cushion_share": 0.328,
+   "any_harm_2025": 0.21,
+   "any_harm_2027": 0.356,
+   "any_harm_2027_low": 0.253,
+   "any_harm_2027_high": 0.551,
+   "any_harm_2028": 0.421,
+   "hit_no_cushion_2027": 0.138,
+   "hit_no_cushion_2027_low": 0.097,
+   "hit_no_cushion_2027_high": 0.213,
+   "hit_no_cushion_2025": 0.083,
+   "harms_per_adult_2027": 0.443,
+   "hit_twice_2027": 0.074,
+   "adults_hit_2027": 5276,
+   "adults_hit_no_cushion_2027": 2047
+  },
+  "Newington": {
+   "town": "Newington",
+   "adults": 25873,
+   "median_household_income": 102884,
+   "low_income_rate": 0.151,
+   "share_white": 0.719,
+   "share_black": 0.044,
+   "share_latino": 0.129,
+   "share_other": 0.108,
+   "no_cushion_survey": 0.323,
+   "no_cushion_income": 0.282,
+   "transport_insecure": 0.116,
+   "not_very_good_health": 0.48,
+   "no_vehicle_households": 0.066,
+   "water": "MDC; New Britain",
+   "mdc": "member",
+   "no_cushion_share": 0.298,
+   "any_harm_2025": 0.209,
+   "any_harm_2027": 0.356,
+   "any_harm_2027_low": 0.253,
+   "any_harm_2027_high": 0.549,
+   "any_harm_2028": 0.42,
+   "hit_no_cushion_2027": 0.127,
+   "hit_no_cushion_2027_low": 0.088,
+   "hit_no_cushion_2027_high": 0.196,
+   "hit_no_cushion_2025": 0.076,
+   "harms_per_adult_2027": 0.442,
+   "hit_twice_2027": 0.074,
+   "adults_hit_2027": 9199,
+   "adults_hit_no_cushion_2027": 3286
+  },
+  "East Windsor": {
+   "town": "East Windsor",
+   "adults": 9426,
+   "median_household_income": 96250,
+   "low_income_rate": 0.167,
+   "share_white": 0.686,
+   "share_black": 0.066,
+   "share_latino": 0.097,
+   "share_other": 0.151,
+   "no_cushion_survey": 0.307,
+   "no_cushion_income": 0.297,
+   "transport_insecure": 0.121,
+   "not_very_good_health": 0.431,
+   "no_vehicle_households": 0.055,
+   "water": "CT Water; MDC (part)",
+   "mdc": "part",
+   "no_cushion_share": 0.3,
+   "any_harm_2025": 0.208,
+   "any_harm_2027": 0.354,
+   "any_harm_2027_low": 0.252,
+   "any_harm_2027_high": 0.547,
+   "any_harm_2028": 0.419,
+   "hit_no_cushion_2027": 0.126,
+   "hit_no_cushion_2027_low": 0.086,
+   "hit_no_cushion_2027_high": 0.196,
+   "hit_no_cushion_2025": 0.076,
+   "harms_per_adult_2027": 0.439,
+   "hit_twice_2027": 0.073,
+   "adults_hit_2027": 3336,
+   "adults_hit_no_cushion_2027": 1190
+  },
+  "Rocky Hill": {
+   "town": "Rocky Hill",
+   "adults": 17363,
+   "median_household_income": 99941,
+   "low_income_rate": 0.128,
+   "share_white": 0.699,
+   "share_black": 0.048,
+   "share_latino": 0.095,
+   "share_other": 0.158,
+   "no_cushion_survey": 0.271,
+   "no_cushion_income": 0.272,
+   "transport_insecure": 0.096,
+   "not_very_good_health": 0.381,
+   "no_vehicle_households": 0.081,
+   "water": "MDC",
+   "mdc": "member",
+   "no_cushion_share": 0.272,
+   "any_harm_2025": 0.206,
+   "any_harm_2027": 0.351,
+   "any_harm_2027_low": 0.25,
+   "any_harm_2027_high": 0.544,
+   "any_harm_2028": 0.414,
+   "hit_no_cushion_2027": 0.114,
+   "hit_no_cushion_2027_low": 0.079,
+   "hit_no_cushion_2027_high": 0.175,
+   "hit_no_cushion_2025": 0.068,
+   "harms_per_adult_2027": 0.434,
+   "hit_twice_2027": 0.072,
+   "adults_hit_2027": 6086,
+   "adults_hit_no_cushion_2027": 1975
+  },
+  "East Granby": {
+   "town": "East Granby",
+   "adults": 3798,
+   "median_household_income": 120938,
+   "low_income_rate": 0.078,
+   "share_white": 0.747,
+   "share_black": 0.034,
+   "share_latino": 0.061,
+   "share_other": 0.159,
+   "no_cushion_survey": 0.289,
+   "no_cushion_income": 0.227,
+   "transport_insecure": 0.094,
+   "not_very_good_health": 0.414,
+   "no_vehicle_households": 0.042,
+   "water": "CT Water; Aquarion; MDC (part)",
+   "mdc": "part",
+   "no_cushion_share": 0.249,
+   "any_harm_2025": 0.205,
+   "any_harm_2027": 0.35,
+   "any_harm_2027_low": 0.247,
+   "any_harm_2027_high": 0.54,
+   "any_harm_2028": 0.413,
+   "hit_no_cushion_2027": 0.106,
+   "hit_no_cushion_2027_low": 0.066,
+   "hit_no_cushion_2027_high": 0.177,
+   "hit_no_cushion_2025": 0.064,
+   "harms_per_adult_2027": 0.433,
+   "hit_twice_2027": 0.072,
+   "adults_hit_2027": 1329,
+   "adults_hit_no_cushion_2027": 404
+  },
+  "Marlborough": {
+   "town": "Marlborough",
+   "adults": 4682,
+   "median_household_income": 142105,
+   "low_income_rate": 0.127,
+   "share_white": 0.818,
+   "share_black": 0.019,
+   "share_latino": 0.1,
+   "share_other": 0.063,
+   "no_cushion_survey": 0.298,
+   "no_cushion_income": 0.249,
+   "transport_insecure": 0.067,
+   "not_very_good_health": 0.381,
+   "no_vehicle_households": 0.023,
+   "water": "CT Water; wells",
+   "mdc": "no",
+   "no_cushion_share": 0.268,
+   "any_harm_2025": 0.205,
+   "any_harm_2027": 0.349,
+   "any_harm_2027_low": 0.247,
+   "any_harm_2027_high": 0.542,
+   "any_harm_2028": 0.413,
+   "hit_no_cushion_2027": 0.113,
+   "hit_no_cushion_2027_low": 0.073,
+   "hit_no_cushion_2027_high": 0.183,
+   "hit_no_cushion_2025": 0.068,
+   "harms_per_adult_2027": 0.432,
+   "hit_twice_2027": 0.071,
+   "adults_hit_2027": 1635,
+   "adults_hit_no_cushion_2027": 530
+  },
+  "Wethersfield": {
+   "town": "Wethersfield",
+   "adults": 21505,
+   "median_household_income": 126806,
+   "low_income_rate": 0.128,
+   "share_white": 0.748,
+   "share_black": 0.034,
+   "share_latino": 0.124,
+   "share_other": 0.094,
+   "no_cushion_survey": 0.29,
+   "no_cushion_income": 0.253,
+   "transport_insecure": 0.083,
+   "not_very_good_health": 0.351,
+   "no_vehicle_households": 0.06,
+   "water": "MDC",
+   "mdc": "member",
+   "no_cushion_share": 0.268,
+   "any_harm_2025": 0.205,
+   "any_harm_2027": 0.349,
+   "any_harm_2027_low": 0.248,
+   "any_harm_2027_high": 0.541,
+   "any_harm_2028": 0.413,
+   "hit_no_cushion_2027": 0.113,
+   "hit_no_cushion_2027_low": 0.078,
+   "hit_no_cushion_2027_high": 0.174,
+   "hit_no_cushion_2025": 0.068,
+   "harms_per_adult_2027": 0.431,
+   "hit_twice_2027": 0.071,
+   "adults_hit_2027": 7501,
+   "adults_hit_no_cushion_2027": 2420
+  },
+  "Hartland": {
+   "town": "Hartland",
+   "adults": 1546,
+   "median_household_income": 113375,
+   "low_income_rate": 0.097,
+   "share_white": 0.941,
+   "share_black": 0.002,
+   "share_latino": 0.032,
+   "share_other": 0.026,
+   "no_cushion_survey": 0.315,
+   "no_cushion_income": 0.246,
+   "transport_insecure": 0.111,
+   "not_very_good_health": 0.387,
+   "no_vehicle_households": 0.04,
+   "water": "no public system (wells)",
+   "mdc": "no",
+   "no_cushion_share": 0.268,
+   "any_harm_2025": 0.204,
+   "any_harm_2027": 0.348,
+   "any_harm_2027_low": 0.246,
+   "any_harm_2027_high": 0.543,
+   "any_harm_2028": 0.411,
+   "hit_no_cushion_2027": 0.113,
+   "hit_no_cushion_2027_low": 0.07,
+   "hit_no_cushion_2027_high": 0.191,
+   "hit_no_cushion_2025": 0.068,
+   "harms_per_adult_2027": 0.431,
+   "hit_twice_2027": 0.071,
+   "adults_hit_2027": 538,
+   "adults_hit_no_cushion_2027": 175
+  },
+  "South Windsor": {
+   "town": "South Windsor",
+   "adults": 20601,
+   "median_household_income": 144961,
+   "low_income_rate": 0.094,
+   "share_white": 0.638,
+   "share_black": 0.036,
+   "share_latino": 0.062,
+   "share_other": 0.264,
+   "no_cushion_survey": 0.241,
+   "no_cushion_income": 0.221,
+   "transport_insecure": 0.056,
+   "not_very_good_health": 0.399,
+   "no_vehicle_households": 0.037,
+   "water": "MDC (part); Manchester; CT Water",
+   "mdc": "part",
+   "no_cushion_share": 0.229,
+   "any_harm_2025": 0.204,
+   "any_harm_2027": 0.348,
+   "any_harm_2027_low": 0.248,
+   "any_harm_2027_high": 0.537,
+   "any_harm_2028": 0.412,
+   "hit_no_cushion_2027": 0.097,
+   "hit_no_cushion_2027_low": 0.066,
+   "hit_no_cushion_2027_high": 0.15,
+   "hit_no_cushion_2025": 0.058,
+   "harms_per_adult_2027": 0.431,
+   "hit_twice_2027": 0.071,
+   "adults_hit_2027": 7173,
+   "adults_hit_no_cushion_2027": 1997
+  },
+  "Southington": {
+   "town": "Southington",
+   "adults": 35600,
+   "median_household_income": 124309,
+   "low_income_rate": 0.119,
+   "share_white": 0.85,
+   "share_black": 0.017,
+   "share_latino": 0.053,
+   "share_other": 0.08,
+   "no_cushion_survey": 0.291,
+   "no_cushion_income": 0.246,
+   "transport_insecure": 0.079,
+   "not_very_good_health": 0.393,
+   "no_vehicle_households": 0.036,
+   "water": "Southington Water",
+   "mdc": "no",
+   "no_cushion_share": 0.266,
+   "any_harm_2025": 0.204,
+   "any_harm_2027": 0.348,
+   "any_harm_2027_low": 0.247,
+   "any_harm_2027_high": 0.542,
+   "any_harm_2028": 0.412,
+   "hit_no_cushion_2027": 0.111,
+   "hit_no_cushion_2027_low": 0.078,
+   "hit_no_cushion_2027_high": 0.172,
+   "hit_no_cushion_2025": 0.067,
+   "harms_per_adult_2027": 0.43,
+   "hit_twice_2027": 0.071,
+   "adults_hit_2027": 12391,
+   "adults_hit_no_cushion_2027": 3964
+  },
+  "Berlin": {
+   "town": "Berlin",
+   "adults": 16412,
+   "median_household_income": 113598,
+   "low_income_rate": 0.089,
+   "share_white": 0.842,
+   "share_black": 0.011,
+   "share_latino": 0.072,
+   "share_other": 0.075,
+   "no_cushion_survey": 0.256,
+   "no_cushion_income": 0.239,
+   "transport_insecure": 0.07,
+   "not_very_good_health": 0.437,
+   "no_vehicle_households": 0.033,
+   "water": "Town of Berlin; Kensington and Worthington fire districts; New Britain",
+   "mdc": "no",
+   "no_cushion_share": 0.246,
+   "any_harm_2025": 0.203,
+   "any_harm_2027": 0.347,
+   "any_harm_2027_low": 0.247,
+   "any_harm_2027_high": 0.538,
+   "any_harm_2028": 0.41,
+   "hit_no_cushion_2027": 0.103,
+   "hit_no_cushion_2027_low": 0.072,
+   "hit_no_cushion_2027_high": 0.158,
+   "hit_no_cushion_2025": 0.062,
+   "harms_per_adult_2027": 0.429,
+   "hit_twice_2027": 0.07,
+   "adults_hit_2027": 5703,
+   "adults_hit_no_cushion_2027": 1687
+  },
+  "Suffield": {
+   "town": "Suffield",
+   "adults": 13162,
+   "median_household_income": 119472,
+   "low_income_rate": 0.086,
+   "share_white": 0.799,
+   "share_black": 0.07,
+   "share_latino": 0.072,
+   "share_other": 0.059,
+   "no_cushion_survey": 0.288,
+   "no_cushion_income": 0.235,
+   "transport_insecure": 0.089,
+   "not_very_good_health": 0.348,
+   "no_vehicle_households": 0.049,
+   "water": "CT Water",
+   "mdc": "no",
+   "no_cushion_share": 0.256,
+   "any_harm_2025": 0.204,
+   "any_harm_2027": 0.347,
+   "any_harm_2027_low": 0.246,
+   "any_harm_2027_high": 0.539,
+   "any_harm_2028": 0.411,
+   "hit_no_cushion_2027": 0.108,
+   "hit_no_cushion_2027_low": 0.073,
+   "hit_no_cushion_2027_high": 0.17,
+   "hit_no_cushion_2025": 0.065,
+   "harms_per_adult_2027": 0.429,
+   "hit_twice_2027": 0.07,
+   "adults_hit_2027": 4567,
+   "adults_hit_no_cushion_2027": 1416
+  },
+  "West Hartford": {
+   "town": "West Hartford",
+   "adults": 49929,
+   "median_household_income": 129890,
+   "low_income_rate": 0.131,
+   "share_white": 0.67,
+   "share_black": 0.079,
+   "share_latino": 0.117,
+   "share_other": 0.133,
+   "no_cushion_survey": 0.22,
+   "no_cushion_income": 0.25,
+   "transport_insecure": 0.096,
+   "not_very_good_health": 0.352,
+   "no_vehicle_households": 0.089,
+   "water": "MDC",
+   "mdc": "member",
+   "no_cushion_share": 0.236,
+   "any_harm_2025": 0.203,
+   "any_harm_2027": 0.347,
+   "any_harm_2027_low": 0.247,
+   "any_harm_2027_high": 0.536,
+   "any_harm_2028": 0.41,
+   "hit_no_cushion_2027": 0.099,
+   "hit_no_cushion_2027_low": 0.069,
+   "hit_no_cushion_2027_high": 0.15,
+   "hit_no_cushion_2025": 0.059,
+   "harms_per_adult_2027": 0.428,
+   "hit_twice_2027": 0.07,
+   "adults_hit_2027": 17318,
+   "adults_hit_no_cushion_2027": 4923
+  },
+  "Canton": {
+   "town": "Canton",
+   "adults": 7853,
+   "median_household_income": 117991,
+   "low_income_rate": 0.102,
+   "share_white": 0.865,
+   "share_black": 0.011,
+   "share_latino": 0.026,
+   "share_other": 0.099,
+   "no_cushion_survey": 0.261,
+   "no_cushion_income": 0.246,
+   "transport_insecure": 0.102,
+   "not_very_good_health": 0.384,
+   "no_vehicle_households": 0.064,
+   "water": "CT Water",
+   "mdc": "no",
+   "no_cushion_share": 0.252,
+   "any_harm_2025": 0.203,
+   "any_harm_2027": 0.347,
+   "any_harm_2027_low": 0.246,
+   "any_harm_2027_high": 0.538,
+   "any_harm_2028": 0.411,
+   "hit_no_cushion_2027": 0.105,
+   "hit_no_cushion_2027_low": 0.071,
+   "hit_no_cushion_2027_high": 0.166,
+   "hit_no_cushion_2025": 0.063,
+   "harms_per_adult_2027": 0.428,
+   "hit_twice_2027": 0.07,
+   "adults_hit_2027": 2724,
+   "adults_hit_no_cushion_2027": 827
+  },
+  "Simsbury": {
+   "town": "Simsbury",
+   "adults": 18823,
+   "median_household_income": 157907,
+   "low_income_rate": 0.083,
+   "share_white": 0.828,
+   "share_black": 0.027,
+   "share_latino": 0.063,
+   "share_other": 0.082,
+   "no_cushion_survey": 0.286,
+   "no_cushion_income": 0.208,
+   "transport_insecure": 0.086,
+   "not_very_good_health": 0.334,
+   "no_vehicle_households": 0.038,
+   "water": "Aquarion; Avon Water; Tariffville FD",
+   "mdc": "no",
+   "no_cushion_share": 0.242,
+   "any_harm_2025": 0.202,
+   "any_harm_2027": 0.346,
+   "any_harm_2027_low": 0.245,
+   "any_harm_2027_high": 0.536,
+   "any_harm_2028": 0.409,
+   "hit_no_cushion_2027": 0.102,
+   "hit_no_cushion_2027_low": 0.069,
+   "hit_no_cushion_2027_high": 0.162,
+   "hit_no_cushion_2025": 0.061,
+   "harms_per_adult_2027": 0.427,
+   "hit_twice_2027": 0.07,
+   "adults_hit_2027": 6506,
+   "adults_hit_no_cushion_2027": 1915
+  },
+  "Glastonbury": {
+   "town": "Glastonbury",
+   "adults": 27659,
+   "median_household_income": 157192,
+   "low_income_rate": 0.084,
+   "share_white": 0.746,
+   "share_black": 0.014,
+   "share_latino": 0.101,
+   "share_other": 0.139,
+   "no_cushion_survey": 0.241,
+   "no_cushion_income": 0.206,
+   "transport_insecure": 0.054,
+   "not_very_good_health": 0.334,
+   "no_vehicle_households": 0.031,
+   "water": "MDC (part); Manchester",
+   "mdc": "part",
+   "no_cushion_share": 0.222,
+   "any_harm_2025": 0.202,
+   "any_harm_2027": 0.344,
+   "any_harm_2027_low": 0.245,
+   "any_harm_2027_high": 0.534,
+   "any_harm_2028": 0.408,
+   "hit_no_cushion_2027": 0.093,
+   "hit_no_cushion_2027_low": 0.064,
+   "hit_no_cushion_2027_high": 0.144,
+   "hit_no_cushion_2025": 0.056,
+   "harms_per_adult_2027": 0.424,
+   "hit_twice_2027": 0.069,
+   "adults_hit_2027": 9525,
+   "adults_hit_no_cushion_2027": 2571
+  },
+  "Farmington": {
+   "town": "Farmington",
+   "adults": 21737,
+   "median_household_income": 141120,
+   "low_income_rate": 0.104,
+   "share_white": 0.713,
+   "share_black": 0.023,
+   "share_latino": 0.07,
+   "share_other": 0.195,
+   "no_cushion_survey": 0.215,
+   "no_cushion_income": 0.226,
+   "transport_insecure": 0.094,
+   "not_very_good_health": 0.312,
+   "no_vehicle_households": 0.051,
+   "water": "New Britain; Valley Water; MDC (part); CT Water",
+   "mdc": "part",
+   "no_cushion_share": 0.221,
+   "any_harm_2025": 0.202,
+   "any_harm_2027": 0.344,
+   "any_harm_2027_low": 0.245,
+   "any_harm_2027_high": 0.532,
+   "any_harm_2028": 0.408,
+   "hit_no_cushion_2027": 0.091,
+   "hit_no_cushion_2027_low": 0.063,
+   "hit_no_cushion_2027_high": 0.142,
+   "hit_no_cushion_2025": 0.055,
+   "harms_per_adult_2027": 0.424,
+   "hit_twice_2027": 0.069,
+   "adults_hit_2027": 7480,
+   "adults_hit_no_cushion_2027": 1988
+  },
+  "Avon": {
+   "town": "Avon",
+   "adults": 14625,
+   "median_household_income": 154058,
+   "low_income_rate": 0.081,
+   "share_white": 0.738,
+   "share_black": 0.022,
+   "share_latino": 0.045,
+   "share_other": 0.195,
+   "no_cushion_survey": 0.222,
+   "no_cushion_income": 0.209,
+   "transport_insecure": 0.068,
+   "not_very_good_health": 0.319,
+   "no_vehicle_households": 0.04,
+   "water": "Avon Water (CT Water)",
+   "mdc": "no",
+   "no_cushion_share": 0.214,
+   "any_harm_2025": 0.201,
+   "any_harm_2027": 0.343,
+   "any_harm_2027_low": 0.244,
+   "any_harm_2027_high": 0.532,
+   "any_harm_2028": 0.407,
+   "hit_no_cushion_2027": 0.09,
+   "hit_no_cushion_2027_low": 0.06,
+   "hit_no_cushion_2027_high": 0.139,
+   "hit_no_cushion_2025": 0.054,
+   "harms_per_adult_2027": 0.423,
+   "hit_twice_2027": 0.068,
+   "adults_hit_2027": 5022,
+   "adults_hit_no_cushion_2027": 1311
+  },
+  "Granby": {
+   "town": "Granby",
+   "adults": 8810,
+   "median_household_income": 120275,
+   "low_income_rate": 0.079,
+   "share_white": 0.897,
+   "share_black": 0.009,
+   "share_latino": 0.025,
+   "share_other": 0.069,
+   "no_cushion_survey": 0.244,
+   "no_cushion_income": 0.228,
+   "transport_insecure": 0.078,
+   "not_very_good_health": 0.307,
+   "no_vehicle_households": 0.024,
+   "water": "Salmon Brook; Aquarion; wells",
+   "mdc": "no",
+   "no_cushion_share": 0.235,
+   "any_harm_2025": 0.201,
+   "any_harm_2027": 0.342,
+   "any_harm_2027_low": 0.243,
+   "any_harm_2027_high": 0.534,
+   "any_harm_2028": 0.406,
+   "hit_no_cushion_2027": 0.098,
+   "hit_no_cushion_2027_low": 0.065,
+   "hit_no_cushion_2027_high": 0.154,
+   "hit_no_cushion_2025": 0.058,
+   "harms_per_adult_2027": 0.422,
+   "hit_twice_2027": 0.068,
+   "adults_hit_2027": 3017,
+   "adults_hit_no_cushion_2027": 862
+  },
+  "Burlington": {
+   "town": "Burlington",
+   "adults": 7177,
+   "median_household_income": 165120,
+   "low_income_rate": 0.063,
+   "share_white": 0.845,
+   "share_black": 0.004,
+   "share_latino": 0.057,
+   "share_other": 0.094,
+   "no_cushion_survey": 0.253,
+   "no_cushion_income": 0.189,
+   "transport_insecure": 0.065,
+   "not_very_good_health": 0.317,
+   "no_vehicle_households": 0.021,
+   "water": "Bristol; CT Water; New Britain; wells",
+   "mdc": "no",
+   "no_cushion_share": 0.215,
+   "any_harm_2025": 0.2,
+   "any_harm_2027": 0.342,
+   "any_harm_2027_low": 0.243,
+   "any_harm_2027_high": 0.532,
+   "any_harm_2028": 0.406,
+   "hit_no_cushion_2027": 0.091,
+   "hit_no_cushion_2027_low": 0.057,
+   "hit_no_cushion_2027_high": 0.149,
+   "hit_no_cushion_2025": 0.054,
+   "harms_per_adult_2027": 0.421,
+   "hit_twice_2027": 0.068,
+   "adults_hit_2027": 2453,
+   "adults_hit_no_cushion_2027": 651
+  }
+ },
+ "county": {
+  "2025": {
+   "any": [
+    21.2,
+    16.21,
+    31.13
+   ],
+   "hit_nocush": [
+    8.58,
+    6.44,
+    12.88
+   ],
+   "no_cushion_share": 33.5,
+   "adults_hit": [
+    151746,
+    115991,
+    222781
+   ],
+   "adults_hit_nocush": [
+    61407,
+    46092,
+    92196
+   ],
+   "nocush_rate": 25.4,
+   "cush_rate": 19.0
+  },
+  "next": {
+   "any": [
+    35.91,
+    25.62,
+    55.34
+   ],
+   "hit_nocush": [
+    14.22,
+    10.14,
+    21.65
+   ],
+   "no_cushion_share": 33.5,
+   "adults_hit": [
+    257019,
+    183371,
+    396107
+   ],
+   "adults_hit_nocush": [
+    101792,
+    72540,
+    154936
+   ],
+   "nocush_rate": 42.4,
+   "cush_rate": 32.6
+  },
+  "after": {
+   "any": [
+    42.37,
+    27.23,
+    71.93
+   ],
+   "hit_nocush": [
+    16.62,
+    10.68,
+    26.92
+   ],
+   "no_cushion_share": 33.5,
+   "adults_hit": [
+    303254,
+    194858,
+    514839
+   ],
+   "adults_hit_nocush": [
+    118954,
+    76429,
+    192680
+   ],
+   "nocush_rate": 49.3,
+   "cush_rate": 38.8
+  },
+  "adults": 715728.0,
+  "top3": {
+   "towns": [
+    "Hartford",
+    "New Britain",
+    "East Hartford"
+   ],
+   "adult_share": 26.738369883531174,
+   "share_of_hit_nocush": 38.35780631109598
+  }
+ },
+ "checks": {
+  "2025": {
+   "model_head": 0.21412703394889832,
+   "one_population": 0.2134845761429117,
+   "income_mix": 0.21347997677266253,
+   "race_mix": 0.21342104238513815,
+   "two_model": 0.031305165956935464,
+   "two_groups": 0.031906770846465676,
+   "hit_nocush": [
+    0.09332687833150015,
+    0.06997673878095464,
+    0.14064477544065287
+   ],
+   "exp_model": 0.2637395938220912,
+   "exp_income": 0.26374814639017363,
+   "exp_race": 0.26374814639017363
+  },
+  "next": {
+   "model_head": 0.363888680934906,
+   "one_population": 0.36189408621807007,
+   "income_mix": 0.36189242857751913,
+   "race_mix": 0.361792488290817,
+   "two_model": 0.10435099903432514,
+   "two_groups": 0.10486689576177377,
+   "hit_nocush": [
+    0.15584750315561424,
+    0.11059556098775464,
+    0.23629095944930698
+   ],
+   "exp_model": 0.5293311835576597,
+   "exp_income": 0.52934921721117,
+   "exp_race": 0.52934921721117
+  },
+  "after": {
+   "model_head": 0.42934751510620117,
+   "one_population": 0.4268844154288387,
+   "income_mix": 0.4268676737698429,
+   "race_mix": 0.42665213165033133,
+   "two_model": 0.17073460359466192,
+   "two_groups": 0.1704740124942055,
+   "hit_nocush": [
+    0.18123540994233361,
+    0.116465983949461,
+    0.2953404604810299
+   ],
+   "exp_model": 0.7885378377002313,
+   "exp_income": 0.7885866126572394,
+   "exp_race": 0.7885866126572392
+  }
+ },
+ "gap_points": {
+  "2025": 3.7273593712164184,
+  "next": 5.367559024734519,
+  "after": 5.4879037054425925
+ },
+ "gap_parts": {
+  "scams": [
+   13.934852374115984,
+   7.910886636585544
+  ],
+  "outages": [
+   19.397093050621354,
+   12.575274719597019
+  ],
+  "supply": [
+   1.873937540150162,
+   1.0860906537115003
+  ]
+ },
+ "county_race": {
+  "White": {
+   "adults": 410966,
+   "no_cushion": 23.3,
+   "any_2025": 20.1,
+   "any_2027": [
+    34.3,
+    24.3,
+    53.5
+   ],
+   "hit_nocush_2027": [
+    9.6,
+    6.7,
+    14.9
+   ],
+   "share_in_top3": 12.3
+  },
+  "Black": {
+   "adults": 89020,
+   "no_cushion": 56.1,
+   "any_2025": 23.1,
+   "any_2027": [
+    38.8,
+    27.7,
+    58.8
+   ],
+   "hit_nocush_2027": [
+    24.0,
+    17.2,
+    36.4
+   ],
+   "share_in_top3": 53.4
+  },
+  "Latino": {
+   "adults": 137706,
+   "no_cushion": 52.5,
+   "any_2025": 23.0,
+   "any_2027": [
+    38.7,
+    27.7,
+    58.4
+   ],
+   "hit_nocush_2027": [
+    22.6,
+    16.2,
+    33.8
+   ],
+   "share_in_top3": 60.2
+  },
+  "Asian, other, multiracial": {
+   "adults": 78035,
+   "no_cushion": 29.3,
+   "any_2025": 21.5,
+   "any_2027": [
+    36.5,
+    26.2,
+    55.5
+   ],
+   "hit_nocush_2027": [
+    12.7,
+    8.9,
+    19.3
+   ],
+   "share_in_top3": 18.1
+  }
+ },
+ "shared": {
+  "mdc_member_adult_share": 40.61850311850312,
+  "mdc_pop_share": 43.37915911103614,
+  "util_chance_2027": 0.6191291599088099
+ }
+}

@@ -1,0 +1,28 @@
+How the model's 2025 base rates compare with the eight years before the window they came from
+  chain                 model rate/yr  expected 2016-23  recalled 2016-23  chance of that few
+  Blood supply                   0.82               6.6                 0                2.9%
+  Medical devices                0.75               6.0                 2               19.2%
+  Medicines (pharmacy)           0.89               7.1                 1                5.5%
+  Food distribution              1.15               9.2                 6               38.7%
+  Pay                            0.32               2.5                 2               60.8%
+
+Headline: at least one serious harm per adult, per year
+                                               in sequence 2027     coupled 2027   in sequence 2028     coupled 2028
+  As delivered                                    33.5% (25-50)    37.7% (27-58)      36.4% (27-52)    46.7% (30-77)
+  1. base rates blended with the long run         33.4% (25-50)    38.3% (27-59)      36.3% (27-52)    47.7% (31-80)
+  2. + 2026 surges fade further                   33.4% (24-50)    38.1% (27-59)      36.3% (26-53)    47.6% (31-80)
+  3. + chance 2026 was a one-off step             32.5% (24-48)    36.4% (26-56)      34.5% (25-50)    42.9% (28-73)
+     (if 2026 was a one-off step, for certain)      30.9% (23-46)    33.3% (24-51)      31.7% (24-45)    36.0% (25-56)
+
+Other figures (as delivered -> recency-corrected)
+  attack index, 2027 (x 2025):          6.3 -> 4.9   (one-off step world: 3.5)
+  coupled 2028 reaches 50%:             42% -> 34%
+  self-spreading attack next year:      18% -> 25%
+  at least one large supply incident:   98% -> 91%   (2025: 83% -> 76%)
+     Blood supply           71% -> 52%
+     Medical devices        62% -> 40%
+     Medicines (pharmacy)   37% -> 29%
+     Food distribution      52% -> 53%
+     Refrigerated stock     25% -> 15%
+     Pay                    21% -> 22%
+  after reimbursement, coupled 2027/28: 29.3% / 35.7%  ->  28.4% / 32.9%

@@ -1,0 +1,28 @@
+series,period,count,days_covered,source
+cve,2026-01,4302,31,NVD API; rejected excluded; read 2026-12-24
+cve,2026-02,4616,28,NVD API; rejected excluded; read 2026-12-24
+cve,2026-03,6233,31,NVD API; rejected excluded; read 2026-12-24
+cve,2026-04,5809,30,NVD API; rejected excluded; read 2026-12-24
+cve,2026-05,6936,31,NVD API; rejected excluded; read 2026-12-24
+cve,2026-06,7941,30,NVD API; rejected excluded; read 2026-12-24
+cve,2026-07,9769,31,NVD API; rejected excluded; read 2026-12-24
+cve,2026-08,12254,31,NVD API; rejected excluded; read 2026-12-24
+cve,2026-09,14920,30,NVD API; rejected excluded; read 2026-12-24
+cve,2026-10,17042,31,NVD API; rejected excluded; read 2026-12-24
+cve,2026-11,17226,30,NVD API; rejected excluded; read 2026-12-24
+cve,2026-12,17932,23,NVD API; rejected excluded; read 2026-12-24
+kev,2026-01,17,31,CISA KEV feed 2026.12.23
+kev,2026-02,28,28,CISA KEV feed 2026.12.23
+kev,2026-03,26,31,CISA KEV feed 2026.12.23
+kev,2026-04,31,30,CISA KEV feed 2026.12.23
+kev,2026-05,21,31,CISA KEV feed 2026.12.23
+kev,2026-06,23,30,CISA KEV feed 2026.12.23
+kev,2026-07,26,31,CISA KEV feed 2026.12.23
+kev,2026-08,31,31,CISA KEV feed 2026.12.23
+kev,2026-09,43,30,CISA KEV feed 2026.12.23
+kev,2026-10,36,31,CISA KEV feed 2026.12.23
+kev,2026-11,44,30,CISA KEV feed 2026.12.23
+kev,2026-12,57,23,CISA KEV feed 2026.12.23
+itrc,2026-Q1,774,90,ITRC via Axis Intelligence (secondary)
+itrc,2026-Q2,1029,91,ITRC via Axis Intelligence (secondary)
+itrc,2026-Q3,1266,92,ITRC via Axis Intelligence (secondary)

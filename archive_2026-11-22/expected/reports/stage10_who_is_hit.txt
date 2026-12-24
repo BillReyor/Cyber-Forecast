@@ -1,0 +1,117 @@
+200,000 draws, recency-corrected coupled forecast.
+
+Check: supply harm splits cleanly into with- and without-buffer parts
+  2025               rebuilt / model supply hazard: 1.0014
+  year to Nov 2027   rebuilt / model supply hazard: 1.0012
+  year to Nov 2028   rebuilt / model supply hazard: 1.0013
+
+Check: assumed adult shares by income band (15%, 18%, 30%, 37%) against the published all-adult figures
+  three months saved   rebuilt 54.4%   published 55%
+  bills unpaid         rebuilt 16.3%   published 16%
+  not enough to eat    rebuilt 7.5%   published 8%
+  no bank account      rebuilt 5.9%   published 6%
+Share without a $400 cash cushion by band (mapped from the rainy-day table): 79%, 56%, 36%, 11%
+Scam-loss multiplier for adults without a cushion (from the income gradient): 1.82 (1.69-1.98)
+
+Check: do the groups add back to the national figure?
+                      model headline  two kinds of adult  income bands  race groups   expected harms per adult: model / income / race
+  2025                         21.4%               21.3%         21.3%        21.3%   0.264 / 0.264 / 0.264
+  year to Nov 2027             36.4%               36.2%         36.2%        36.2%   0.529 / 0.529 / 0.529
+  year to Nov 2028             42.9%               42.7%         42.7%        42.7%   0.789 / 0.789 / 0.789
+  (medians. The headline treats everyone as average; letting harm concentrate on people without a cushion
+   leaves slightly fewer people hit at least once and more hit twice)
+
+=== National: adults hit by a serious harm who have no cash cushion to absorb it
+  2025               9.3% of adults (7-14) = 24 million (18-37);   hit twice or more, all adults: 3.2% (if everyone were average: 3.1%)
+  year to Nov 2027   15.6% of adults (11-24) = 41 million (29-62);   hit twice or more, all adults: 10.5% (if everyone were average: 10.4%)
+  year to Nov 2028   18.1% of adults (12-30) = 47 million (30-77);   hit twice or more, all adults: 17.0% (if everyone were average: 17.1%)
+
+=== By family income (national)
+                           no cushion  any serious harm: 2025   year to Nov 2027   year to Nov 2028  no cushion and hit, 2027  harms per adult
+  Under $25,000                   79%           23.8% (18-36)      40.1% (28-61)      46.8% (30-77)             33.1% (23-51)             0.51
+  $25,000-49,999                  56%           22.8% (17-34)      38.4% (27-59)      45.0% (29-75)             24.0% (17-36)             0.49
+  $50,000-99,999                  36%           21.2% (16-31)      36.0% (26-56)      42.4% (27-72)             15.1% (11-23)             0.45
+  $100,000 or more                11%           19.8% (15-29)      33.8% (24-53)      40.2% (26-69)                4.6% (3-8)             0.41
+
+=== By race and ethnicity (national)
+                           no cushion  any serious harm: 2025   year to Nov 2027   year to Nov 2028  no cushion and hit, 2027  harms per adult
+  White                           28%           20.4% (16-30)      34.8% (25-54)      41.1% (26-71)              11.4% (8-17)             0.43
+  Black                           61%           23.3% (18-34)      39.1% (28-59)      45.9% (30-76)             26.1% (19-39)             0.50
+  Hispanic                        55%           23.1% (18-34)      38.8% (28-59)      45.4% (30-75)             23.6% (17-35)             0.49
+  Asian                           24%           21.8% (17-31)      36.7% (27-55)      43.3% (28-72)              10.4% (8-15)             0.46
+  Other or multiracial            46%           22.0% (17-32)      37.3% (27-57)      43.8% (28-73)             19.3% (13-30)             0.47
+
+=== With and without a cash cushion (national, year to Nov 2027)
+  no cushion (37% of adults):   42.1% (30-64)    2025: 25.2% (19-38)    year to Nov 2028: 49.0% (31-80)
+  with a cushion (63%):         32.8% (23-51)    2025: 19.1% (15-28)    year to Nov 2028: 39.0% (25-68)
+  expected harms per year, no cushion vs cushion: 0.55 vs 0.40 (x1.34); hit twice or more: 14% vs 8%
+  lowest vs highest income band, year to Nov 2027: any harm x1.17 (1.09-1.27); hit with no cushion x7.1 (5.2-10.9)
+  Black vs White adults: any harm x1.12 (1.06-1.17); hit with no cushion x2.3 (2.1-2.5)
+  Hispanic vs White adults: any harm x1.11 (1.06-1.16); hit with no cushion x2.1 (1.9-2.2)
+  Asian vs White adults: any harm x1.05 (1.01-1.10); hit with no cushion x0.9 (0.8-1.0)
+  gap between lowest and highest income band (points): 2025 3.7, 2027 5.4, 2028 5.5
+
+=== Where the gap comes from (yearly chance, year to Nov 2027; no cushion vs cushion)
+  scams       13.9% vs   7.9%   (x1.83)
+  outages     19.4% vs  12.6%   (x1.69)
+  supply       1.9% vs   1.1%   (x1.77)
+  the rest    19.3% for both (account takeover, care, utilities, state action, worms)
+
+Check: two independent estimates of each town's no-cushion share (survey vs income structure): correlation 0.90, mean gap 3.5 points
+
+=== Hartford County, Connecticut: 715,728 adults in 29 towns
+                                     2025   year to Nov 2027   year to Nov 2028
+  United States             21.3% (16-32)      36.2% (26-56)      42.7% (27-72)
+  Hartford County           21.2% (16-31)      35.9% (26-55)      42.4% (27-72)
+  adults with at least one serious harm, year to Nov 2027: 257,019 (183,371-396,107); 2025: 151,746
+  adults without a cushion: 34% (239,794); of all adults, hit with no cushion: 14.2% (10-22) = 101,792 people (2025: 61,407)
+  chance for an adult without a cushion 42.4% (30-64); with one 32.6% (23-51)
+
+  town             adults no cushion  any harm 2025   year to Nov 2027    2028  hit, no cushion  adults hit  of them no cushion
+  Hartford         93,580        52%          22.9%      38.5% (28-58)   45.2%    22.5% (16-34)      36,028              21,024
+  New Britain      57,908        45%          22.2%      37.4% (27-57)   44.0%    18.9% (14-29)      21,658              10,937
+  East Hartford    39,886        41%          22.0%      37.2% (27-57)   43.8%    17.7% (13-27)      14,851               7,065
+  Manchester       47,697        36%          21.4%      36.3% (26-56)   42.8%    15.2% (11-23)      17,301               7,250
+  Bristol          49,100        36%          21.3%      36.2% (26-56)   42.7%    15.4% (11-23)      17,768               7,549
+  Enfield          33,335        34%          21.2%      36.0% (26-56)   42.5%    14.8% (10-23)      12,012               4,918
+  Bloomfield       18,782        31%          21.2%      36.0% (26-55)   42.5%     13.4% (9-21)       6,758               2,512
+  Windsor Locks    10,242        33%          21.0%      35.7% (25-55)   42.0%     13.3% (9-21)       3,656               1,364
+  Windsor          23,800        29%          21.0%      35.6% (25-55)   42.1%     12.5% (9-19)       8,484               2,983
+  Plainville       14,817        33%          21.0%      35.6% (25-55)   42.1%    13.8% (10-21)       5,276               2,047
+  Newington        25,873        30%          20.9%      35.6% (25-55)   42.0%     12.7% (9-20)       9,199               3,286
+  East Windsor      9,426        30%          20.8%      35.4% (25-55)   41.9%     12.6% (9-20)       3,336               1,190
+  Rocky Hill       17,363        27%          20.6%      35.1% (25-54)   41.4%     11.4% (8-17)       6,086               1,975
+  East Granby       3,798        25%          20.5%      35.0% (25-54)   41.3%     10.6% (7-18)       1,329                 404
+  Marlborough       4,682        27%          20.5%      34.9% (25-54)   41.3%     11.3% (7-18)       1,635                 530
+  Wethersfield     21,505        27%          20.5%      34.9% (25-54)   41.3%     11.3% (8-17)       7,501               2,420
+  Hartland          1,546        27%          20.4%      34.8% (25-54)   41.1%     11.3% (7-19)         538                 175
+  South Windsor    20,601        23%          20.4%      34.8% (25-54)   41.2%      9.7% (7-15)       7,173               1,997
+  Southington      35,600        27%          20.4%      34.8% (25-54)   41.2%     11.1% (8-17)      12,391               3,964
+  Berlin           16,412        25%          20.3%      34.7% (25-54)   41.0%     10.3% (7-16)       5,703               1,687
+  Suffield         13,162        26%          20.4%      34.7% (25-54)   41.1%     10.8% (7-17)       4,567               1,416
+  West Hartford    49,929        24%          20.3%      34.7% (25-54)   41.0%      9.9% (7-15)      17,318               4,923
+  Canton            7,853        25%          20.3%      34.7% (25-54)   41.1%     10.5% (7-17)       2,724                 827
+  Simsbury         18,823        24%          20.2%      34.6% (25-54)   40.9%     10.2% (7-16)       6,506               1,915
+  Glastonbury      27,659        22%          20.2%      34.4% (24-53)   40.8%      9.3% (6-14)       9,525               2,571
+  Farmington       21,737        22%          20.2%      34.4% (24-53)   40.8%      9.1% (6-14)       7,480               1,988
+  Avon             14,625        21%          20.1%      34.3% (24-53)   40.7%      9.0% (6-14)       5,022               1,311
+  Granby            8,810        24%          20.1%      34.2% (24-53)   40.6%      9.8% (6-15)       3,017                 862
+  Burlington        7,177        21%          20.0%      34.2% (24-53)   40.6%      9.1% (6-15)       2,453                 651
+
+  highest vs lowest town (Hartford vs Burlington): any harm x1.12 (1.07-1.17); hit with no cushion x2.5 (1.8-3.4)
+  Hartford, New Britain, East Hartford: 27% of the county's adults, 38% of adults hit with no cushion
+
+=== Hartford County by race and ethnicity (modelled from town data; year to Nov 2027)
+                                 adults no cushion  any harm 2025   year to Nov 2027  hit, no cushion live in Hartford, New Britain, East Hartford
+  White                         410,966        23%          20.1%      34.3% (24-53)      9.6% (7-15)                                      12%
+  Black                          89,020        56%          23.1%      38.8% (28-59)    24.0% (17-36)                                      53%
+  Latino                        137,706        53%          23.0%      38.7% (28-58)    22.6% (16-34)                                      60%
+  Asian, other, multiracial      78,035        29%          21.5%      36.5% (26-56)     12.7% (9-19)                                      18%
+  Black vs White residents, hit with no cushion: x2.5 (2.3-2.7)
+  Latino vs White residents, hit with no cushion: x2.3 (2.2-2.5)
+
+=== Shared systems
+  MDC member towns hold 41% of the county's adults; the MDC system serves about 390,900 people, 43% of the county's 901,094 residents (some customers are outside the county)
+  model's yearly chance an adult loses water, power or fuel to a cyber incident, year to Nov 2027: 0.62% (1 in 162); applied equally to every town
+
+wrote hartford_county_towns.csv and who_is_hit_results.json

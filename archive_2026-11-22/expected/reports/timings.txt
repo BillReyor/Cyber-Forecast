@@ -1,0 +1,16 @@
+stage01_individual  1s
+stage02_reaction_loops  3s
+stage03_infrastructure  6s
+stage04_sector_cascades  9s
+stage05_ai_timeline  12s
+stage06_state_actors  23s
+stage07_flaw_stock  114s
+stage08_goods_stock  38s
+stage08_large_incidents  37s
+stage09_coupled  222s
+stage09_recency_check  130s
+stress_rapid_rise  41s
+stress_break_ins  34s
+stage10_cache  138s
+stage10_who_is_hit  30s
+stage11_national_cost  3s

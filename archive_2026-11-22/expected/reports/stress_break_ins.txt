@@ -1,0 +1,6 @@
+share of breaches that start from a software flaw (weighted mean): 0.31
+other-vector growth to next year, central (median): 1.11
+  central                                      breaches 1.51x  harm 32.1%  ATO 11.6%  card 26.0%  notice 92%
+  non-flaw break-ins grow 1.5x faster          breaches 1.91x  harm 33.4%  ATO 12.6%  card 28.4%  notice 96%
+  non-flaw break-ins double                    breaches 2.31x  harm 34.4%  ATO 13.6%  card 30.5%  notice 98%
+  non-flaw break-ins triple                    breaches 3.10x  harm 36.3%  ATO 15.2%  card 34.2%  notice 99%

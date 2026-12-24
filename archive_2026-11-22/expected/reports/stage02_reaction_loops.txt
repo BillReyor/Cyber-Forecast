@@ -1,0 +1,76 @@
+200,000 paired draws. First-order = stage-1 forecast held flat, no reactions.
+
+=== Loop A: Patch whiplash (organisations)
+  metric                                      2025  1st-order   Year 1   Year 2    Y2 80% interval  Y2 chg  P(worse)
+  Organisations breached (x first-order)     1.00x      1.00x    1.01x    1.01x        0.97x-1.08x   1.01x       57%
+  Major-outage rate (x first-order)          1.00x      1.00x    1.06x    1.11x        1.03x-1.24x   1.11x       95%
+  Serious outage                              6.0%      12.2%    12.9%    13.5%         3.1%-39.6%   1.10x       95%
+  At least one serious harm                  20.8%      32.4%    33.1%    33.6%        23.3%-53.9%   1.03x       97%
+
+=== Loop B: Capability trap (organisations)
+  metric                                      2025  1st-order   Year 1   Year 2    Y2 80% interval  Y2 chg  P(worse)
+  Major-outage rate (x first-order)          1.00x      1.00x    1.02x    1.10x        0.95x-1.59x   1.10x       79%
+  Organisations breached (x first-order)     1.00x      1.00x    1.01x    1.04x        0.98x-1.29x   1.04x       79%
+  Serious outage                              6.0%      12.2%    12.5%    13.9%         3.0%-44.0%   1.09x       79%
+  At least one serious harm                  20.8%      32.4%    32.8%    34.1%        23.4%-57.7%   1.03x       79%
+
+=== Loop C: Reinvestment + repeat targeting (criminals)
+  metric                                      2025  1st-order   Year 1   Year 2    Y2 80% interval  Y2 chg  P(worse)
+  Loses money to a scam                       5.9%       8.5%     8.5%     8.6%         6.2%-11.8%   1.01x       96%
+  Account taken over                          8.0%      10.7%    10.7%    10.7%         8.4%-13.8%   1.00x       94%
+  Avg scam loss per adult ($)                 $267       $451     $453     $458          $340-$617   1.01x       96%
+
+=== Loop D: Device stock ratchet (nobody reacts)
+  metric                                      2025  1st-order   Year 1   Year 2    Y2 80% interval  Y2 chg  P(worse)
+  Home device compromised                     2.2%       4.6%     4.7%     5.0%         1.8%-13.7%   1.11x       67%
+  Account taken over                          8.0%      10.7%    10.8%    10.9%         8.5%-14.2%   1.02x       66%
+
+=== Loop E: Fatigue vs learning (individuals)
+  metric                                      2025  1st-order   Year 1   Year 2    Y2 80% interval  Y2 chg  P(worse)
+  Fraudulent card charge                     21.9%      25.7%    25.7%    25.8%        20.4%-32.7%   1.00x       63%
+  Account taken over                          8.0%      10.7%    10.7%    10.8%         8.4%-13.8%   1.00x       63%
+  Loses money to a scam                       5.9%       8.5%     8.5%     8.5%         6.2%-11.6%   1.00x       63%
+
+=== Loop F: Panic priming (the public)
+  metric                                      2025  1st-order   Year 1   Year 2    Y2 80% interval  Y2 chg  P(worse)
+  Utility/physical service disrupted (mean)       -       0.7%     0.8%     0.7%                  -   1.02x         -
+  P(event reaching 1M+ people)                   -      31.7%    33.0%    32.3%                  -   1.02x         -
+
+=== Loop ABCDEF: ALL LOOPS TOGETHER
+  metric                                      2025  1st-order   Year 1   Year 2    Y2 80% interval  Y2 chg  P(worse)
+  Organisations breached (x first-order)     1.00x      1.00x    1.03x    1.09x        0.98x-1.48x   1.09x       84%
+  Major-outage rate (x first-order)          1.00x      1.00x    1.09x    1.27x        1.04x-1.91x   1.27x       94%
+  Serious outage                              6.0%      12.2%    13.3%    15.8%         3.5%-48.7%   1.24x       94%
+  Fraudulent card charge                     21.9%      25.7%    26.1%    27.0%        21.0%-35.6%   1.04x       87%
+  Account taken over                          8.0%      10.7%    11.0%    11.6%         8.8%-15.9%   1.08x       83%
+  Loses money to a scam                       5.9%       8.5%     8.6%     9.0%         6.4%-12.6%   1.04x       95%
+  Avg scam loss per adult ($)                 $267       $451     $459     $478          $352-$657   1.05x       95%
+  Home device compromised                     2.2%       4.6%     4.7%     5.0%         1.8%-13.7%   1.11x       67%
+  P(event reaching 1M+ people)                   -      31.7%    33.1%    32.9%                  -   1.04x         -
+  At least one serious harm                  20.8%      32.4%    33.7%    36.4%        24.5%-61.8%   1.10x       95%
+
+Compounding test, Year 2, mean added probability over first-order (points):
+  At least one serious harm    sum of solo loops +4.38   all together +5.10   ratio 1.17
+  Account taken over           sum of solo loops +0.80   all together +1.18   ratio 1.47
+  Loses money to a scam        sum of solo loops +0.37   all together +0.58   ratio 1.57
+
+P(more than half of adults suffer a serious harm in Year 2): first-order 11%, with reactions 21%
+
+Loop A quarter by quarter (medians): stance of cautious / fast organisations (negative = freezing, positive = rushing), outage rate and breach volume vs first-order
+  Q1: cautious -0.15  fast +0.04  outages 0.91x  breaches 1.03x
+  Q2: cautious +0.01  fast +0.18  outages 1.13x  breaches 1.01x
+  Q3: cautious +0.02  fast +0.21  outages 1.13x  breaches 1.00x
+  Q4: cautious +0.02  fast +0.22  outages 1.13x  breaches 1.00x
+  Q5: cautious +0.02  fast +0.23  outages 1.13x  breaches 1.00x
+  Q6: cautious +0.02  fast +0.23  outages 1.13x  breaches 1.00x
+  Q7: cautious +0.01  fast +0.23  outages 1.13x  breaches 1.00x
+  Q8: cautious +0.01  fast +0.23  outages 1.13x  breaches 1.00x
+
+Added chance of a serious harm from reactions (points over first-order):
+  Year 1: median +1.1, 80% interval +0.1 to +3.3, 99th percentile +7.3
+  Year 2: median +3.1, 80% interval +0.5 to +12.2, 99th percentile +31.6
+
+Loop B absorption capacity (median, 1.00 = today): Q1: 0.98  Q2: 0.97  Q3: 0.95  Q4: 0.93  Q5: 0.91  Q6: 0.90  Q7: 0.88  Q8: 0.86
+  after 8 quarters: median 0.86, 80% interval 0.45-1.08; P(capacity ends lower) 79%; P(falls by a quarter or more) 33%
+
+Loop D long run: if nothing changes, the compromised-device stock settles at 1.61x the first-order level (80% interval 0.87-3.03x); by end of Year 2 it has reached 1.11x

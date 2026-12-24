@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+out/
+stage10_cache.npz
+/*_results.json
+/hartford_county_towns.csv

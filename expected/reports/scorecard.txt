@@ -1,0 +1,58 @@
+=== Backtest: fitted to Jan-Aug 2026 only (effective sample 6,556). Median and 80% range
+    Percentile = where the outcome fell in the model's range (10-90 is inside). Score: lower is better.
+
+  New software flaws (month-to-month noise 7%)
+            observed                      model  percentile                same as Aug            trend continues
+  2026-09     15,119     11,757 (10,257-13,767)          97      12,017 (9,669-14,935)     12,697 (11,142-14,468)
+  2026-10     16,712     12,578 (10,481-15,618)          95      12,017 (8,836-16,342)     14,567 (12,663-16,755)
+  2026-11     17,456     13,298 (10,665-17,275)          90      12,017 (8,246-17,511)     16,712 (14,377-19,424)
+  2026-12     23,701*    13,839 (10,811-18,658)          98      12,017 (7,780-18,562)     19,173 (16,308-22,539)
+
+  Exploited-flaw list additions (month-to-month noise 22%)
+            observed                      model  percentile                same as Aug            trend continues
+  2026-09         44                 35 (25-47)          83                 30 (20-45)                 29 (19-43)
+  2026-10         35                 40 (28-56)          33                 30 (17-53)                 30 (19-46)
+  2026-11         45                 46 (31-70)          47                 30 (15-60)                 31 (19-49)
+  2026-12         75*                51 (34-83)          85                 30 (14-67)                 32 (19-52)
+
+  US data compromises, Q3 2026: observed 1,256; model   1,019 (856-1,226), percentile 92; same as Q2 1,032
+  * 23 days, scaled to a full month: provisional
+
+  Scores                              Sep-Nov score  typical miss  in range  Sep-Dec score  typical miss  in range
+  cve: model                                       0.186           31% 0/3               0.241           40% 0/4
+  cve: model, anchored on Jan-Aug                  0.245           43% 0/3               0.301           53% 0/4
+  cve: same as August                              0.201           36% 1/3               0.275           50% 1/4
+  cve: trend continues                             0.082           13% 2/3               0.098           15% 2/4
+  kev: model                                       0.100           13% 3/3               0.134           21% 4/4
+  kev: model, anchored on Jan-Aug                  0.129           21% 3/3               0.129           21% 4/4
+  kev: same as August                              0.194           35% 3/3               0.296           57% 3/4
+  kev: trend continues                             0.206           38% 2/3               0.318           58% 2/4
+
+=== This version's predictions, scaled to a 30.4-day month or 91-day quarter
+  cve|2027-01           18,877 (16,065-22,540)
+  cve|2027-02           19,087 (15,926-23,526)
+  cve|2027-03           19,284 (15,640-24,590)
+  cve|2027-04           19,242 (15,257-25,529)
+  cve|2027-05           19,164 (14,809-25,810)
+  cve|2027-06           19,099 (14,654-26,362)
+  cve|2027-07           18,885 (14,222-26,913)
+  cve|2027-08           18,690 (13,861-27,128)
+  cve|2027-09           18,548 (13,495-27,516)
+  cve|2027-10           18,270 (13,256-27,927)
+  cve|2027-11           18,181 (12,996-27,829)
+  kev|2027-01                       56 (41-80)
+  kev|2027-02                       60 (41-89)
+  kev|2027-03                      62 (42-100)
+  kev|2027-04                      64 (40-114)
+  kev|2027-05                      66 (39-126)
+  kev|2027-06                      67 (38-137)
+  kev|2027-07                      68 (36-149)
+  kev|2027-08                      69 (35-162)
+  kev|2027-09                      70 (34-170)
+  kev|2027-10                      69 (33-181)
+  kev|2027-11                      71 (32-193)
+  itrc|2026-Q4             1,311 (1,055-1,668)
+  itrc|2027-Q1             1,515 (1,162-2,195)
+  itrc|2027-Q2             1,693 (1,252-2,839)
+  itrc|2027-Q3             1,855 (1,306-3,503)
+  Major outages a month, 2027 (not scored: no agreed count exists): 1.3 (0.7-2.6)
