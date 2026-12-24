@@ -1,22 +1,22 @@
-200,000 draws, seed 20261122. Per US adult, 12 months. Percentages.
+400,000 draws, seed 20261122. Per US adult, 12 months. Percentages.
 
 outcome                      2025 base  forecast     80% interval   change
-breach_notice                   80.20%    90.90%   83.70-96.68%    1.13x
-any_major_outage                49.33%    76.04%   26.58-99.20%    1.43x
-card_fraud                      21.89%    25.65%   20.30-32.50%    1.16x
-consequential_outage             5.99%    12.16%    2.72-36.33%    2.03x
-account_takeover                 7.96%    10.71%    8.41-13.75%    1.34x
-scam_loss                        5.95%     8.49%    6.17-11.57%    1.43x
-home_device_compromised          2.23%     4.59%    1.75-12.06%    2.05x
-care_disrupted                   1.42%     2.58%    0.81- 8.12%    1.82x
-ot_service_disrupted             0.38%     0.72%    0.02- 1.69%    1.90x
-any_consequential_harm          20.83%    32.45%   22.82-51.38%    1.54x
+breach_notice                   80.20%    90.88%   83.70-96.65%    1.13x
+any_major_outage                49.39%    76.14%   26.62-99.19%    1.43x
+card_fraud                      21.89%    25.64%   20.29-32.51%    1.16x
+consequential_outage             5.99%    12.20%    2.72-36.27%    2.02x
+account_takeover                 7.95%    10.69%    8.40-13.74%    1.34x
+scam_loss                        5.95%     8.48%    6.18-11.58%    1.43x
+home_device_compromised          2.23%     4.58%    1.74-12.03%    2.05x
+care_disrupted                   1.42%     2.57%    0.81- 8.17%    1.82x
+ot_service_disrupted             0.37%     0.72%    0.02- 1.70%    1.92x
+any_consequential_harm          20.81%    32.40%   22.81-51.35%    1.54x
 
-Breach-volume multiplier (orgs breached vs 2025): median 1.47x, 80% interval 1.18-2.03x
-P(at least one OT event reaching >=1M people in the year): baseline 20%, forecast 32%
+Breach-volume multiplier (orgs breached vs 2025): median 1.47x, 80% interval 1.18-2.02x
+P(at least one OT event reaching >=1M people in the year): baseline 19%, forecast 32%
 Average scam loss per adult (the median person loses $0): $267 -> median $451, 80% interval $338-$603
-Added chance of at least one consequential harm: median 11.3 points, 80% interval 5.4 to 22.3; P(it rises at all) = 99.7%
-Scenario, outages flat at 2025 level: composite median 27.5% (80% interval 20.9%-37.9%)
+Added chance of at least one consequential harm: median 11.3 points, 80% interval 5.4 to 22.4; P(it rises at all) = 99.7%
+Scenario, outages flat at 2025 level: composite median 27.4% (80% interval 20.8%-37.9%)
 
 What drives the added risk (rank correlation with the change in composite):
   outage_growth            +0.55
@@ -24,6 +24,6 @@ What drives the added risk (rank correlation with the change in composite):
   scam_growth              +0.31
   outage_events0           +0.21
   outage_conseq_share      +0.17
-  care_growth              +0.17
+  care_growth              +0.16
   exploit_growth           +0.13
   fraud_elasticity         +0.10

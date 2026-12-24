@@ -14,7 +14,7 @@ import os
 import numpy as np
 
 SEED = int(os.environ.get("SEED", 20261122))
-N = 200_000
+N = 400_000
 rng = np.random.default_rng(SEED)
 Z90 = 1.2815515655
 

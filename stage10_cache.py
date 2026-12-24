@@ -5,7 +5,7 @@ own cushion. who_is_hit_mc.py reads this file so the split by group runs in seco
 
 Run:  python3 stage10_cache.py     (needs recency_check.py and stages 1-9 alongside; ~10-15 minutes)
 """
-import contextlib, io, sys, numpy as np
+import contextlib, io, json, sys, numpy as np
 
 PATH = "stage10_cache.npz"
 CH = ("scam", "ato", "outage", "care", "util", "supply", "state", "worm", "head", "net")
@@ -75,6 +75,9 @@ def build(path=PATH):
     np.savez_compressed(path, **out)
 
     wq = lambda x, q: float(np.sort(x)[0]) if False else c.wq(x, q)
+    q3 = lambda x: [c.wq(x.astype(float), q) for q in (10, 50, 90)]
+    json.dump({p: dict(headline=q3(out[f"{p}_head"]), harms={k: c.wm(out[f"{p}_{k}"].astype(float)) for k in CH[:8] if f"{p}_{k}" in out})
+               for p in ("2025", "ytd", "next", "after")}, open("headline_results.json", "w"), indent=1)
     print("saved", path)
     print("supply check (largest gap vs the recency run, per period):", gaps)
     for p in ("2025", "ytd", "next", "after"):

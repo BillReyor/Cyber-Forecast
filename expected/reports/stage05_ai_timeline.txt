@@ -1,62 +1,62 @@
-200,000 draws, calibrated to 2026 observations. Effective sample size 13,605.
+400,000 draws, calibrated to 2026 observations. Effective sample size 27,763.
 
 Calibration fit (weighted median of the model vs what was observed):
-  attack index     observed 1.88x   model 1.84x  (1.46-2.34)
-  discovery index  observed 2.43x   model 2.50x  (1.95-3.19)
-  breach volume    observed 1.21x   model 1.17x  (1.08-1.28)
+  attack index     observed 1.88x   model 1.84x  (1.45-2.33)
+  discovery index  observed 2.43x   model 2.42x  (1.88-3.13)
+  breach volume    observed 1.21x   model 1.17x  (1.08-1.29)
 
 === AI drivers and the two indices (2025 = 1)
                                                             2025              2026 YTD      Year to Nov 2027
-  Attack index (exploit activity)               1.00 (1.00-1.00)      1.84 (1.46-2.34)     7.83 (3.98-21.18)
-  Discovery index (flaws found)                 1.00 (1.00-1.00)      2.50 (1.95-3.19)     5.96 (3.46-12.15)
-  Attack chain automatable, open models               0.7% (0-3)          11.4% (3-26)         72.3% (51-91)
-  Cost per run, fixed capability                               1                   1/9                  1/73
-  Organisations breached                        1.00 (1.00-1.00)      1.17 (1.08-1.28)      1.78 (1.28-3.36)
-  Major-outage rate                             1.00 (1.00-1.00)      1.50 (1.23-1.96)      2.22 (1.47-4.01)
+  Attack index (exploit activity)               1.00 (1.00-1.00)      1.84 (1.45-2.33)     7.92 (4.04-21.75)
+  Discovery index (flaws found)                 1.00 (1.00-1.00)      2.42 (1.88-3.13)     9.05 (4.11-31.29)
+  Attack chain automatable, open models               0.7% (0-3)          11.4% (3-26)         72.7% (51-91)
+  Cost per run, fixed capability                               1                   1/9                  1/86
+  Organisations breached                        1.00 (1.00-1.00)      1.17 (1.08-1.29)      1.80 (1.29-3.41)
+  Major-outage rate                             1.00 (1.00-1.00)      1.47 (1.21-1.92)      2.77 (1.62-6.66)
 
 === Per US adult, per year
                                                             2025              2026 YTD      Year to Nov 2027
-  At least one serious harm                        20.7% (16-31)         25.8% (19-40)         36.8% (26-57)
-  Serious outage                                     5.9% (1-17)           8.8% (2-26)          13.0% (3-39)
-  Fraudulent card charge                           21.9% (18-26)         23.3% (19-28)         27.8% (22-38)
-  Account taken over                                  8.0% (7-9)           9.1% (8-11)         12.3% (10-17)
+  At least one serious harm                        20.8% (16-31)         25.8% (19-40)         39.9% (27-66)
+  Serious outage                                     6.0% (1-18)           8.9% (2-26)          16.7% (4-52)
+  Fraudulent card charge                           21.9% (18-26)         23.3% (19-28)         28.0% (22-39)
+  Account taken over                                  8.0% (7-9)           9.1% (7-11)          12.4% (9-18)
   Loses money to a scam                               5.9% (5-7)            7.1% (6-9)          10.1% (7-14)
-  Home device compromised                             2.2% (1-5)            3.3% (1-8)           8.8% (3-26)
-  Care disrupted                                      1.4% (1-4)            1.8% (1-5)           3.3% (1-10)
-  Receives a breach notice                         80.2% (75-85)         85.1% (79-90)        94.6% (87-100)
+  Home device compromised                             2.2% (1-5)            3.3% (1-8)           8.8% (3-27)
+  Care disrupted                                      1.4% (1-4)            1.8% (1-5)           3.3% (1-11)
+  Receives a breach notice                         80.2% (75-85)         85.1% (79-90)        94.7% (87-100)
 
 === Critical sectors, per US adult, per year
                                                             2025              2026 YTD      Year to Nov 2027
-  Internet down 4h+                                 20.5% (4-51)          30.4% (8-62)         47.8% (17-80)
-  Banking down 4h+ (with cascade)                  24.7% (10-44)         33.2% (16-54)         47.4% (24-74)
-  Fuel affected: 1 in                                        344                   297                   176
-  Water affected: 1 in                                    10,228                   770                   391
-  Power affected: 1 in                                         -                 8,598                 5,435
-  P(internet event, 10%+ adults)                             55%                   67%                   81%
-  P(banking event, 10%+ adults)                              25%                   32%                   44%
-  P(water event, 100k+ people)                                6%                   43%                   52%
+  Internet down 4h+                                 20.2% (4-52)          30.1% (8-62)         55.7% (20-89)
+  Banking down 4h+ (with cascade)                  24.7% (11-44)         32.6% (16-54)         53.8% (28-84)
+  Fuel affected: 1 in                                        336                   291                   167
+  Water affected: 1 in                                     9,823                   765                   386
+  Power affected: 1 in                                         -                 8,591                 4,886
+  P(internet event, 10%+ adults)                             53%                   66%                   85%
+  P(banking event, 10%+ adults)                              25%                   31%                   50%
+  P(water event, 100k+ people)                                6%                   44%                   53%
   P(power event, any)                                         0%                   11%                   18%
   P(fuel event, 1M+ people)                                  14%                   16%                   25%
 
 === What each AI input is worth in the year to Nov 2027 (medians)
   scenario                                        attack  discovery  automatable  serious outage  harm ex-utilities
-  central case                                     7.83x      5.96x          72%           13.0%              36.2%
-  open models: lag halves                          8.93x      5.96x          84%           13.0%              36.9%
-  open models: lag doubles                         4.73x      5.96x          41%           13.0%              33.9%
-  criminal tooling arrives with no delay           9.17x      5.96x          86%           13.0%              37.0%
-  criminal tooling delayed 6 more months           4.59x      5.96x          37%           13.0%              33.7%
-  frontier progress twice as fast                  7.84x      6.22x          72%           13.2%              36.4%
-  frontier progress half as fast                   7.82x      5.75x          72%           12.8%              36.1%
-  inference: 10x faster cost decline              12.45x     15.15x          72%           20.5%              44.1%
-  inference: cost stops falling                    4.98x      2.61x          72%            8.5%              30.9%
-  chips: shortage eases                            8.75x     10.07x          72%           16.8%              39.6%
-  chips: shortage worsens                          7.13x      2.99x          72%            9.2%              32.8%
+  central case                                     7.92x      9.05x          73%           16.7%              39.3%
+  open models: lag halves                          9.03x      9.05x          84%           16.7%              39.9%
+  open models: lag doubles                         4.82x      9.05x          41%           16.7%              36.8%
+  criminal tooling arrives with no delay           9.29x      9.05x          87%           16.7%              40.1%
+  criminal tooling delayed 6 more months           4.66x      9.05x          37%           16.7%              36.6%
+  frontier progress twice as fast                  7.93x     10.04x          73%           17.5%              39.9%
+  frontier progress half as fast                   7.91x      8.24x          73%           15.9%              38.7%
+  inference: 10x faster cost decline              12.62x     25.06x          73%           26.5%              48.9%
+  inference: cost stops falling                    4.99x      3.49x          73%           10.4%              32.4%
+  chips: shortage eases                            8.83x     15.60x          73%           21.6%              43.4%
+  chips: shortage worsens                          7.18x      4.27x          73%           11.5%              34.9%
 
 === Which uncertain inputs drive next year's attack index (rank correlation)
   uplift       +0.87
-  w            -0.56
-  m50          +0.25
-  b_att        +0.18
-  lag          +0.17
-  eff          +0.15
+  w            -0.58
+  m50          +0.23
+  b_att        +0.20
+  eff          +0.16
+  lag          +0.15
   adopt        +0.14

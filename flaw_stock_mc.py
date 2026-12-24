@@ -19,7 +19,7 @@ Exploitation draws on the stocks:
   known-flaw attacks   attacker capability x (patched-but-undeployed + leaked backlog + legacy known)
 Patches shipped are the load organisations must absorb, which drives change-failure outages.
 
-Calibrated by importance weighting on eight 2026 observations (data to 23 Dec 2026). Time is months since mid-2025.
+Calibrated by importance weighting on nine 2026 observations (data to 23 Dec 2026). Time is months since mid-2025.
 Run:  python3 flaw_stock_mc.py     (needs the stage 1-5 scripts alongside; QUICK=1 skips scenarios)
 """
 import contextlib
@@ -35,7 +35,8 @@ s1, s3 = s5.s1, s5.s3
 N, POP, S, P5, AI = s1.N, s1.US_POP, s3.S, s5.P, s5.AI
 rng = np.random.default_rng(s1.SEED + 6)
 T_NOW, DT, T_END = 17.0, 0.25, 41
-WIN = {"cal": (6, 14), "cal9": (6, 15), "aut": (14, 17), "ytd": (6, 17), "next": (17, 29), "after": (29, 41)}
+WIN = {"cal": (6, 14), "cal9": (6, 15), "q1": (6, 9), "q2": (9, 12), "ja": (12, 14),
+       "aut": (14, 17), "ytd": (6, 17), "next": (17, 29), "after": (29, 41)}
 YEARS = {"2025": 0, "ytd": 1, "next": 2, "after": 3}
 LABEL = {"2025": "2025", "ytd": "2026 YTD", "next": "Year to Nov 2027", "after": "Year to Nov 2028"}
 PER = ("2025", "ytd", "next", "after")
@@ -106,7 +107,7 @@ F = dict(
 )
 LEVERS = ("x_T", "x_O", "cap_T", "cap_O", "g_fix", "ps_T", "ps_O", "d_ai", "unmaint", "retire", "s_max")
 TRACE = ("UT", "UO", "UL", "KO_yr", "KL", "fixT", "patch", "load", "Ez", "Ek", "A")
-KEYS = ("Ez", "Ek", "A", "patch", "fixT", "load", "Eleg", "EkT", "EkO", "EkL")
+KEYS = ("Ez", "Ek", "A", "found", "patch", "fixT", "load", "Eleg", "EkT", "EkO", "EkL")
 
 
 def simulate(f=F, f2=None, ai=AI, trace=False):
@@ -174,7 +175,8 @@ def simulate(f=F, f2=None, ai=AI, trace=False):
         EkO = an * b_O * (PO / P0 + f["lk"] * np.maximum(KO / KO0 - 1, 0))
         EkL = an * f["b_L"] * KL
         Ek = EkT + EkO + EkL
-        vals = dict(Ez=Ez, Ek=Ek, A=0.76 * Ez + 0.24 * Ek, patch=patch, fixT=fT, load=load,
+        vals = dict(Ez=Ez, Ek=Ek, A=0.76 * Ez + 0.24 * Ek, patch=patch,
+                    found=(f["s_T"] * discT + (1 - f["s_T"]) * discO) * 12, fixT=fT, load=load,
                     Eleg=an * KL, EkT=EkT, EkO=EkO, EkL=EkL)
         for w, (lo, hi) in WIN.items():
             if lo <= t < hi:
@@ -225,7 +227,9 @@ R = simulate(trace=True)
 #   flaws 10.5 -> 18, so known-flaw exploitation ~2.5 -> 7. GTIG has published nothing later.
 # [DATA] CVEs published (NVD, rejected excluded), 2026 by month: 4,302 4,616 6,235 5,812 6,933
 #   7,941 9,769 12,254 (Aug) 14,923 17,042 17,228 (Nov), against 48,149 / 12 = 4,012 a month in
-#   2025: Jan-Aug 1.80x, Aug 3.05x, Sep-Nov 4.09x. The Linux kernel's share is about 10% in both
+#   2025: Jan-Mar 1.26x, Apr-Jun 1.72x, Jul-Aug 2.74x, Sep-Nov 4.09x. Fitted in four stretches so
+#   the model learns the shape of the rise. A flaw is published when it is found, whether or not a
+#   fix has shipped, so these are matched to flaws found, not to patches shipped. The Linux kernel's share is about 10% in both
 #   years, so no adjustment is made for it.
 # [DATA->JUDGMENT] exploitation, Sep-Nov: CISA's exploited list grew by 43, 36 and 44 = 41 a month,
 #   2.0x its 2025 pace (245 / 12) and 1.62x its own Jan-Aug pace (203 / 8). Chaining 1.62 to
@@ -247,10 +251,11 @@ def breach(per, go, f=F):
 
 OBS = [("zero-day exploitation, Jan-Aug", R["per"]["cal"]["Ez"], 1.375, 0.15),
        ("known-flaw exploitation, Jan-Aug", R["per"]["cal"]["Ek"], 2.80, 0.25),
-       ("patches shipped, Jan-Aug", R["per"]["cal"]["patch"], 1.80, 0.20),
-       ("patches shipped, Aug", R["aug"], 3.05, 0.25),
+       ("flaws found, Jan-Mar", R["per"]["q1"]["found"], 1.26, 0.20),
+       ("flaws found, Apr-Jun", R["per"]["q2"]["found"], 1.72, 0.20),
+       ("flaws found, Jul-Aug", R["per"]["ja"]["found"], 2.74, 0.20),
+       ("flaws found, Sep-Nov", R["per"]["aut"]["found"], 4.09, 0.20),
        ("top-tier patches, Aug-Nov", R["late"], 8.0, 0.60),
-       ("patches shipped, Sep-Nov", R["per"]["aut"]["patch"], 4.09, 0.25),
        ("all exploitation, Sep-Nov", R["per"]["aut"]["A"], 2.35, 0.30),
        ("breach volume, Jan-Sep", breach(R["per"]["cal9"], go_y), 1.21, 0.10)]
 logw = np.zeros(N)
@@ -335,7 +340,7 @@ for p in PER:
     IND[p]["any_serious_harm"] = 1 - miss
 
 # ------------------------------------------------------------------- REPORT
-print(f"{N:,} draws, calibrated on eight 2026 observations. Effective sample size {ESS:,.0f}.\n")
+print(f"{N:,} draws, calibrated on nine 2026 observations. Effective sample size {ESS:,.0f}.\n")
 print("Calibration fit (weighted median of the model vs observed):")
 for name, model, obs, sd in OBS:
     print(f"  {name:34s} observed {obs:5.2f}x   model {wq(model,50):5.2f}x  ({wq(model,10):.2f}-{wq(model,90):.2f})")
@@ -371,7 +376,7 @@ print("  Check, not used in calibration: Glasswing's public ledger alone listed 
       "\n  Nov 2026 with 217 marked fixed. Findings are not CVEs, so this is an order-of-magnitude check.")
 
 print("\n=== Flows and exploitation (2025 = 1), period averages\n" + hdr)
-for k, name in (("fixT", "Patches shipped, top-tier"), ("patch", "Patches shipped, all (CVE-like)"),
+for k, name in (("found", "Flaws found (CVE-like)"), ("fixT", "Patches shipped, top-tier"), ("patch", "Patches shipped, all"),
                 ("load", "Patch load people must absorb"), ("Ez", "Zero-day exploitation"),
                 ("Ek", "Known-flaw exploitation"), ("Eleg", "  legacy exploitation alone"),
                 ("A", "Attack index")):

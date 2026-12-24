@@ -1,7 +1,7 @@
 #!/bin/sh
 # Runs the stages in order and writes each printed report to out/.
-#   sh run_all.sh          every stage (about 15 minutes on a 2-core machine)
-#   sh run_all.sh final    only the headline, town table and cost table (about 3 minutes)
+#   sh run_all.sh          every stage (roughly 30 minutes)
+#   sh run_all.sh final    only the headline, town table and cost table (roughly 5 minutes)
 set -e
 cd "$(dirname "$0")"
 mkdir -p out

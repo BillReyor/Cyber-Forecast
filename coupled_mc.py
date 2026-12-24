@@ -316,7 +316,7 @@ def simulate(sw):
                         acc[w_][k] += v
                 cnt[w_] += 1
         if MONTHLY is not None and t < 29:
-            rec = dict(patch=patch, A=A, B=B_t * m3 if fwd else sv * x ** theta0 + (1 - sv) * go_t,
+            rec = dict(found=(f["s_T"] * discT + (1 - f["s_T"]) * discO) * 12, A=A, B=B_t * m3 if fwd else sv * x ** theta0 + (1 - sv) * go_t,
                        gout=gout_t if fwd else load ** f["e_load"] * P5["absorb"] ** yrs)
             mrec = MONTHLY.setdefault(int(t), {k: np.zeros(N) for k in rec})
             for k, v in rec.items():

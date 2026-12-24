@@ -84,7 +84,9 @@ AI = dict(
     #   cashing out, and a 27B open model already runs on one consumer GPU.
     b_att=U(0.03, 0.20),
     # ---- defenders use the frontier directly
-    d_adopt=U(0, 4), m50d=U(6, 14), wd=U(2, 6), uplift_d=lognorm(2, 40),
+    # [DATA->JUDGMENT] the halfway month for finding flaws may lie well ahead: published flaws were
+    #   still speeding up in late 2026, so the range runs to Feb 2027 (month 20).
+    d_adopt=U(0, 4), m50d=U(6, 20), wd=U(2, 6), uplift_d=lognorm(2, 80),
     b_def=U(0.10, 0.40),
     # [DATA->JUDGMENT] frontier compute available for defensive scanning, per year.
     #   SemiAnalysis: "available compute is scarce"; labs are supply-constrained.

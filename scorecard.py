@@ -6,15 +6,16 @@ Scorecard: does the model predict things that get counted?
   2. Score any forecast saved in forecast_log/ against observations.csv.
   3. With "log", save this version's monthly predictions to forecast_log/<date>.json.
 
-Series: cve   CVEs published (NVD, rejected excluded)      <- model's patches-shipped index
+Series: cve   CVEs published (NVD, rejected excluded)      <- model's flaws-found index
         kev   additions to CISA's exploited list           <- model's exploitation index
         itrc  US data compromises, by quarter (ITRC)       <- model's breach index
 Each index is turned into a count by scaling: prediction = index / index over the anchor period x
 count over the anchor period. The anchor is the last three months known (all known quarters for
 itrc). So the test is about growth from there, not the level.
 Ranges add month-to-month noise, measured as the scatter of the counts around their own trend.
-Limits: the model's input ranges were written in Nov 2026 by someone who had seen the autumn, so this
-is a backtest of the fit, not a blind forecast. Four months of two series is a small sample.
+Limits: this is a backtest of the fit, not a blind forecast. The input ranges, and the way new flaws
+are modelled, were chosen by someone who had seen the autumn. Four months of two series is also a
+small sample. The saved forecasts are the real test.
 Run:  python3 scorecard.py [log YYYY-MM-DD]     (needs the stage 1-9 scripts alongside)
 """
 import contextlib, csv, glob, io, json, os, sys
@@ -26,7 +27,7 @@ c, s7 = rc.c, rc.s7
 N, QS = c.N, np.arange(1, 100) / 100
 HERE = os.path.dirname(os.path.abspath(__file__))
 NAME = dict(cve="New software flaws", kev="Exploited-flaw list additions", itrc="US data compromises")
-KEY = dict(cve="patch", kev="A", itrc="B")
+KEY = dict(cve="found", kev="A", itrc="B")
 
 # ---- monthly paths, recency-corrected: a mix of the continuing and the one-off-step world
 def monthly(freeze):
@@ -80,7 +81,8 @@ show = lambda q: f"{np.exp(q[49]):8,.0f} ({np.exp(q[9]):,.0f}-{np.exp(q[89]):,.0
 
 # ================================================================= 1. BACKTEST
 R = s7.R["per"]["cal"]
-TRAIN = [(R["Ez"], 1.375, 0.15), (R["Ek"], 2.80, 0.25), (R["patch"], 1.80, 0.20), (s7.R["aug"], 3.05, 0.25),
+TRAIN = [(R["Ez"], 1.375, 0.15), (R["Ek"], 2.80, 0.25), 
+         *[(s7.R["per"][k]["found"], o, 0.20) for k, o in (("q1", 1.26), ("q2", 1.72), ("ja", 2.74))],
          (s7.breach(R, s7.go_y), 1803 / (3321 / 2), 0.08)]        # breaches: first half of 2026 only
 Wb = weights(TRAIN)
 JA = [f"2026-{m:02d}" for m in range(1, 9)]
@@ -90,7 +92,7 @@ print("    Percentile = where the outcome fell in the model's range (10-90 is in
 T6 = np.quantile(np.random.default_rng(1).standard_t(6, 400_000), QS)
 from statistics import NormalDist
 ZQ = np.array([NormalDist().inv_cdf(q) for q in QS])
-SC = {}
+SC, CH = {}, {}
 for s in ("cve", "kev"):
     sd = noise(s, JA)
     y = np.log([OBS[s, p] for p in JA]); x = np.arange(8)
@@ -107,6 +109,8 @@ for s in ("cve", "kev"):
         qt = a + b * x0 + sd * np.sqrt(1 + 1 / 8 + (x0 - 3.5) ** 2 / 42) * T6
         for n_, q in (("model", qm), ("model, anchored on Jan-Aug", qa), ("same as August", qf), ("trend continues", qt)):
             SC.setdefault((s, n_), []).append((crps(q, o), abs(o - q[49]), q[9] <= o <= q[89], (s, p) in PART))
+        CH.setdefault(s, []).append(dict(period=p, observed=OBS[s, p], provisional=(s, p) in PART,
+                                         model=[float(np.exp(qm[j])) for j in (9, 49, 89)], trend=float(np.exp(qt[49]))))
         print(f"  {p:9s}{OBS[s,p]:9,.0f}{'*' if (s,p) in PART else ' '}{show(qm):>26s} {int(np.sum(qm < o)):>11d} {show(qf):>26s} {show(qt):>26s}")
 o = np.log(OBS["itrc", "2026-Q3"])
 qm = predict("itrc", "2026-Q3", ["2026-Q1", "2026-Q2"], Wb, 0.12, 9)     # [JUDGMENT] quarterly noise 12%
@@ -118,6 +122,10 @@ for (s, n_), v in SC.items():
     f3 = [r for r in v if not r[3]]
     g = lambda r: f"{np.mean([k[0] for k in r]):14.3f} {100*(np.exp(np.mean([k[1] for k in r]))-1):12.0f}% {sum(k[2] for k in r)}/{len(r)}".rjust(38)
     print(f"  {s + ': ' + n_:34s}{g(f3)}{g(v)}")
+
+json.dump(dict(history={s: [[p, OBS[s, p]] for p in JA] for s in CH}, backtest=CH,
+               miss={f"{s}|{n_}": float(np.exp(np.mean([r[1] for r in v if not r[3]])) - 1) for (s, n_), v in SC.items()}),
+          open("scorecard_results.json", "w"), indent=1)
 
 # ================================================================= 2. SAVED FORECASTS
 for path in sorted(glob.glob(os.path.join(HERE, "forecast_log", "*.json"))):

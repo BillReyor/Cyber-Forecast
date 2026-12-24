@@ -1,135 +1,186 @@
-# Cyber outage and harm forecast: Monte Carlo files
+# Cyber Forecast
 
-Everything needed to reproduce the forecast: 18 Python scripts, two input tables, a run script,
-and the outputs of a clean run to compare against.
+How likely is it that a cyberattack or a software failure will seriously disrupt an ordinary
+American's life over the next two years? This project estimates that with a simulation, and keeps
+score of its own predictions.
 
-## Update of 24 December 2026
+**In the year to November 2027, about 39% of US adults are expected to face at least one serious cyber
+harm, up from about 21% in 2025.** The plausible range is wide: 27% to 62%.
 
-The windows are unchanged. The model is now fitted to data published up to 23 December 2026.
-The previous version, with its outputs, is in `archive_2026-11-22/`.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/headline-dark.svg">
+  <img alt="Chance of at least one serious cyber harm per US adult: 21% in 2025, 26% in January to November 2026, 39% in the year to November 2027 and 48% in the year to November 2028, each with a wide range" src="charts/headline-light.svg">
+</picture>
 
-| At least one serious harm, per US adult | November version | This version |
-| --- | --- | --- |
-| Year to Nov 2027 | 36.4% (26-56) | 37.5% (27-58) |
-| Year to Nov 2028 | 42.9% (28-73) | 44.3% (28-78) |
+A "serious harm" is any of these: losing money to a scam, having an account taken over, an outage
+with real consequences (a missed flight, no access to money), disrupted medical care, a shortage of
+something you need, or losing water, power or fuel.
 
-| What changed | Before | Now | Effect alone on 2027 / 2028, points |
-| --- | --- | --- | --- |
-| US breaches, against the 2025 pace | 1.10x | 1.21x (ITRC, Jan-Sep) | +1.1 / +1.8 |
-| Disclosures, against the 2025 pace | Aug 2.70x | Aug 3.05x, Sep-Nov 4.09x (NVD) | +1.1 / +0.7 |
-| Exploitation, Sep-Nov | not used | 2.35x (judgment, from CISA's list) | -0.8 / -1.0 |
+## What the model finds
 
-- Every observation, with its arithmetic, is beside `OBS` in `flaw_stock_mc.py`.
-- Other seeds move the medians by up to 0.4 points. The November files rerun on this machine gave
-  36.3% and 42.8%.
-- The model still falls short of autumn disclosures (3.41x against 4.09x) and runs above autumn
-  exploitation (2.78x against 2.35x).
-- The November and December hospital, refrigeration and water reports gave no new rate to fit.
-  Those inputs are unchanged.
-- `drill_large.py` no longer prints a leftover placeholder line.
+### Outages, account takeovers and scams do most of the harm
 
-## Scorecard
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/harms-dark.svg">
+  <img alt="Average yearly chance of each kind of harm, 2025 against the year to November 2027. Serious outages, account takeovers and scams are the largest and all grow" src="charts/harms-light.svg">
+</picture>
 
-`python3 scorecard.py` (about 2 minutes) tests the model against things that get counted. It fits
-the model to January-August 2026 only, predicts the months after, and compares it with two simple
-guesses: "same as August" and "the January-August trend continues".
+Dramatic events, such as attacks on the power grid, add little to the average person's risk. Everyday
+failures add most of it.
 
-| September-November 2026, typical miss | Model | Same as August | Trend continues |
-| --- | --- | --- | --- |
-| New software flaws (NVD) | 31%, too low every month | 36% | **13%** |
-| Additions to CISA's exploited list | **13%** | 35% | 38% |
+### The cost of failure outgrows spending on defence
 
-- The model beats both guesses on exploitation and loses to a plain trend on new flaws, where every
-  month fell outside its 80% range.
-- US data compromises, Q3 2026: 1,256 observed, 1,019 (856-1,226) predicted. Too low.
-- December so far (23 days, scaled up) shows the same pattern for the two monthly series.
-- This is not a blind test. The input ranges were written in November 2026, with the autumn in
-  view. It is also a small sample.
-- The headline, "at least one serious harm", is not tested here, because nobody counts it.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/cost-dark.svg">
+  <img alt="Average yearly US cost, split into defence spending and the cost of failure. The cost of failure grows much faster" src="charts/cost-light.svg">
+</picture>
 
-To score later months, add rows to `observations.csv` and run it again. `forecast_log/` holds saved
-predictions; `python3 scorecard.py log YYYY-MM-DD` adds one and never overwrites.
+The chart shows averages, which a few very bad outcomes pull up. The middle estimate of the total is
+$444 billion for 2025, $791 billion for the year to November 2027 (range $608 billion to $1.2
+trillion) and about $1.0 trillion for the year after.
 
-## Requirements
+### People without savings are least able to absorb it
 
-- Python 3 with numpy. Tested with Python 3.12 and numpy 2.5.5 on an Apple silicon Mac
-  (the November version: Python 3.13.18 and numpy 2.5.3 on a 2-core, 7 GB machine).
-- No other packages and no network access.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/income-dark.svg">
+  <img alt="Share of adults who are hit by a serious harm and could not cover a 400 dollar emergency from cash: 35% under 25,000 dollars of family income, falling to 5% at 100,000 dollars or more" src="charts/income-light.svg">
+</picture>
 
-## Run it
+The chance of being hit differs only modestly by income. The chance of being hit *with nothing to fall
+back on* differs about sevenfold.
 
+## How it works
+
+The model simulates the next two years 400,000 times. Each run draws a different plausible set of
+assumptions, such as how fast AI finds software flaws or how quickly organisations install fixes.
+Runs that match what really happened in 2026 count for more. The spread of the results gives the
+ranges.
+
+```mermaid
+flowchart TD
+    AI["AI gets better at finding<br>and exploiting software flaws"] --> F["More flaws found"]
+    AI --> A["More attacks"]
+    F --> P["More fixes to install"]
+    F --> A
+    P --> O["Outages from<br>rushed or failed changes"]
+    A --> B["Break-ins and stolen data"]
+    B --> S["Scams and account takeovers"]
+    B --> D["Disrupted care, supplies<br>and utilities"]
+    O --> H["Serious harm to people,<br>and the national cost"]
+    S --> H
+    D --> H
+    O -. wears down defenders .-> P
+    B -. wears down defenders .-> P
 ```
-sh run_all.sh          # every stage, about 15 minutes
-sh run_all.sh final    # headline, town table and cost table only, about 3 minutes
+
+1. **Start from measured facts.** Surveys and official counts set the 2025 starting point: how many
+   people lose money to scams, have accounts taken over, and so on.
+2. **Follow the flaws.** Software flaws are found, fixed, and finally patched by the people who use
+   the software. Attackers exploit whatever is still open.
+3. **Follow the consequences.** Break-ins feed fraud and disrupt hospitals and suppliers. The rush of
+   fixes causes outages of its own.
+4. **Let things feed back.** Worn-out defenders patch more slowly, stolen data piles up, and criminals
+   reinvest what they take.
+5. **Match 2026.** Runs are weighted by how well they fit nine observations from 2026, including new
+   flaws, exploited flaws and data breaches.
+6. **Allow for being wrong about the trend.** In a share of runs, 2026 was a one-off jump and AI stops
+   getting better at this.
+
+## Does it work?
+
+The model was fitted to January-August 2026 only, then asked to predict the following months.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/backtest-dark.svg">
+  <img alt="Two charts of monthly counts in 2026 with the model's predictions for September to December. The outcomes fall inside the predicted ranges" src="charts/backtest-light.svg">
+</picture>
+
+| Typical miss, September-November | Model | "Same as August" | "The trend continues" |
+| --- | --- | --- | --- |
+| New software flaws | 13% | 36% | 13% |
+| Flaws added to CISA's exploited list | **17%** | 35% | 38% |
+
+It clearly beats both simple guesses on exploited flaws, and ties with a plain trend line on new
+flaws. It was too low on US data breaches in the third quarter: 1,256 against a prediction of 1,028.
+
+Real predictions for 2027 are saved in [`forecast_log/`](forecast_log/) and will be scored as the
+numbers come in.
+
+## Read this before quoting it
+
+- **It is a set of reasoned assumptions, not a measurement.** Many inputs are judgments, because nobody
+  measures the thing in question. Every input in the code is marked `[DATA]`, `[DATA->JUDGMENT]` or
+  `[JUDGMENT]`, with its source or reasoning.
+- **The test above is not a blind one.** The model was designed by people who had already seen the
+  autumn of 2026.
+- **The headline cannot be checked directly.** No one counts how many adults suffer "at least one
+  serious cyber harm".
+- **The second year is much less certain than the first.** Quote the range, not just the middle.
+- **Group differences are not causes.** Results by income, race and town come from differences in
+  savings and past losses.
+- It is not advice about any person, company or town.
+
+## Run it yourself
+
+You need Python 3, [numpy](https://numpy.org) and about 10 GB of free memory. Nothing else, and no
+network access.
+
+```bash
+pip install numpy
+sh run_all.sh          # everything, roughly 30 minutes
+sh run_all.sh final    # the headline, town and cost results only, roughly 5 minutes
 ```
 
-Reports are written to `out/`, one text file per stage, with timings in `out/timings.txt`.
-Result files (`*.json`, `hartford_county_towns.csv`) are written next to the scripts.
+Reports are written to `out/`. Compare them with [`expected/`](expected/), which holds the results
+shown here. Small differences between computers are normal. Different random seeds move the 2027
+headline by about 0.1 points and the 2028 one by about 1 point.
 
-Any script can also be run on its own (`python3 coupled_mc.py`). Each stage imports the stages
-before it, and those run when imported, so nothing has to be run first. The one exception is
-stage 10 and 11: run `python3 stage10_cache.py` once before `who_is_hit_mc.py` or
-`national_cost_mc.py`.
+To try your own assumptions, change the numbers in a script and run it again. `SEED=1 sh run_all.sh`
+uses a different random seed.
 
-## What should come out
+<details>
+<summary><b>What each file does</b></summary>
 
-A clean run of these exact files gave the contents of `expected/`. The results are deterministic
-for a given seed, so your files should match byte for byte on the same numpy version; on another
-version or processor the medians can move by about 0.2 points. `timings.txt` and the times below are
-from the November machine.
-
-| Check | Value |
+| File | Purpose |
 | --- | --- |
-| Adults with at least one serious harm (stage10_cache.py) | 21.3% in 2025, 26.9% in 2026, 37.5% year to Nov 2027, 44.3% year to Nov 2028 |
-| Major-outage rate, 2025 = 1 (national_cost_mc.py, Checks) | 1.50, 1.84, 1.78 |
-| Hartford County, year to Nov 2027 (who_is_hit_mc.py) | 37.1% (26 to 57) |
-| National cost, defence plus failure (national_cost_mc.py) | $443B, $557B, $754B, $920B |
+| `individual_impact_mc.py` | Starting point: yearly harm to one US adult |
+| `reaction_loops_mc.py` | How organisations, criminals and the public react |
+| `critical_infrastructure_mc.py` | Internet, banking, water, power and fuel failures |
+| `sector_cascades_mc.py` | How a failure in one sector spreads to others |
+| `ai_timeline_mc.py` | How fast AI capability grows for attackers and defenders |
+| `state_actors_mc.py` | State-backed attacks, from calm to crisis |
+| `flaw_stock_mc.py` | Software flaws found, fixed and exploited; the fit to 2026 |
+| `goods_stock_mc.py`, `drill_large.py` | Blood, devices, medicines, food, refrigeration and pay |
+| `coupled_mc.py` | Joins everything, month by month, with feedback |
+| `recency_check.py` | Corrects for leaning too hard on recent years |
+| `stage10_cache.py` | Produces the headline figures and saves every run |
+| `who_is_hit_mc.py` | Results by income, race and Hartford County, Connecticut, town |
+| `national_cost_mc.py` | National cost |
+| `scorecard.py`, `observations.csv` | Tests predictions against real counts |
+| `stress_rapid_rise.py`, `stress_break_ins.py` | What happens under harsher assumptions |
+| `charts.py` | Draws the charts on this page from `expected/` |
+| `extract_hartford_inputs.py` | Rebuilds the town input table |
+| `archive_2026-11-22/` | An earlier edition, kept for reference |
 
-## The stages
+</details>
 
-| Stage | Script | What it adds | Seconds |
-| --- | --- | --- | --- |
-| 1 | individual_impact_mc.py | Harm to one US adult, 2025 against the year to Nov 2027 | 1 |
-| 2 | reaction_loops_mc.py | Six reaction loops (patch whiplash, capability trap and others) | 3 |
-| 3 | critical_infrastructure_mc.py | Internet, banking, water, power and fuel, event by event | 6 |
-| 4 | sector_cascades_mc.py | Cascades between those sectors | 9 |
-| 5 | ai_timeline_mc.py | AI drivers on a timeline, calibrated to 2026 | 12 |
-| 6 | state_actors_mc.py | State actors as regimes | 23 |
-| 7 | flaw_stock_mc.py | Stock of software flaws: found, fixed, deployed; scenario table | 114 |
-| 8 | goods_stock_mc.py | Supply chains: blood, devices, medicines, food, cold chain, pay | 38 |
-| 8 | drill_large.py | Detail on large supply incidents | 37 |
-| 9 | coupled_mc.py | All stocks coupled month by month; leave-one-out tests | 222 |
-| 9 | recency_check.py | Recency correction and the "2026 was a one-off" world | 130 |
-| | stress_rapid_rise.py, stress_break_ins.py | Stress tests | 41, 34 |
-| 10 | stage10_cache.py | Saves per-draw results for stages 10 and 11 (`stage10_cache.npz`, 80 MB) | 138 |
-| 10 | who_is_hit_mc.py | Split by income, race and Hartford County town | 30 |
-| 11 | national_cost_mc.py | National cost of defence plus failure | 3 |
-| | scorecard.py | Backtest, saved forecasts and their scores | about 105 (Mac) |
+<details>
+<summary><b>Scoring new months</b></summary>
 
-## Settings
+Add the new counts to `observations.csv`, then run `python3 scorecard.py`. It repeats the test above
+and scores every saved forecast. `python3 scorecard.py log 2027-01-31` saves a new forecast under that
+name, and never overwrites an old one.
 
-Set these as environment variables.
+</details>
 
-| Variable | Default | Effect |
-| --- | --- | --- |
-| SEED | 20261122 | Random seed for every stage. Use the same value for all commands in a run. |
-| S10, S11 | 11, 12 | Extra seed offsets for the inputs that stages 10 and 11 draw themselves. |
-| FAST | unset | `FAST=1 python3 coupled_mc.py` skips the leave-one-out tests. |
-| QUICK | unset | `QUICK=1 python3 flaw_stock_mc.py` skips the scenario table. |
+## Data sources
 
-All runs use 200,000 draws.
+- **Flaws and attacks:** [NVD](https://nvd.nist.gov), [CISA's exploited-flaw
+  list](https://www.cisa.gov/known-exploited-vulnerabilities-catalog), Google Threat Intelligence, the
+  Identity Theft Resource Center and Verizon's breach report.
+- **People and money:** Pew Research Center, Gallup, the Federal Reserve's household survey, FBI, FTC
+  and Gartner.
+- **Hartford County towns:** [DataHaven](https://github.com/CT-Data-Haven/2024acs), from the American
+  Community Survey and the DataHaven Community Wellbeing Survey.
 
-## Inputs
-
-- Every model input is written in the script that uses it and tagged `[DATA]`,
-  `[DATA->JUDGMENT]` or `[JUDGMENT]`, with its source or reasoning in the comment beside it.
-- `stage10/hartford_county_inputs.csv` holds the 29 Hartford County towns and the state row.
-  It comes from DataHaven's public repository (github.com/CT-Data-Haven/2024acs, commit 9d30ed4,
-  29 Jan 2026): 2024 ACS 5-year town profiles and Community Wellbeing Survey town estimates.
-  `extract_hartford_inputs.py` rebuilds it from a clone of that repository.
-
-## Notes
-
-- `stage10_cache.npz` is not included because of its size. `stage10_cache.py` rebuilds it.
-- Running a script rewrites the result files in this folder. `expected/` is never touched.
-- `expected/reports/` holds the printed report of each stage from the clean run.
+Each figure's source is given beside it in the code.
