@@ -1,51 +1,54 @@
-400,000 draws, calibrated on nine 2026 observations. Effective sample size 4,827.
+400,000 draws, calibrated on 12 2026 observations. Effective sample size 1,988.
 
 Calibration fit (weighted median of the model vs observed):
   zero-day exploitation, Jan-Aug     observed  1.38x   model  1.21x  (1.04-1.46)
-  known-flaw exploitation, Jan-Aug   observed  2.80x   model  2.39x  (1.87-3.07)
-  flaws found, Jan-Mar               observed  1.26x   model  1.34x  (1.18-1.55)
-  flaws found, Apr-Jun               observed  1.72x   model  1.87x  (1.59-2.17)
-  flaws found, Jul-Aug               observed  2.74x   model  2.64x  (2.28-3.07)
+  known-flaw exploitation, Jan-Aug   observed  2.80x   model  2.44x  (1.90-3.16)
+  flaws found, Jan-Mar               observed  1.26x   model  1.34x  (1.18-1.56)
+  flaws found, Apr-Jun               observed  1.72x   model  1.88x  (1.59-2.18)
+  flaws found, Jul-Aug               observed  2.74x   model  2.65x  (2.29-3.08)
   flaws found, Sep-Nov               observed  4.09x   model  3.82x  (3.11-4.76)
-  top-tier patches, Aug-Nov          observed  8.00x   model  6.00x  (3.83-9.27)
-  all exploitation, Sep-Nov          observed  2.35x   model  2.85x  (2.21-3.66)
-  breach volume, Jan-Sep             observed  1.21x   model  1.20x  (1.09-1.33)
+  top-tier patches, Aug-Nov          observed  8.00x   model  5.96x  (3.85-9.27)
+  all exploitation, Sep-Nov          observed  2.35x   model  2.89x  (2.24-3.77)
+  breach notices, Jan-Mar            observed  0.93x   model  1.07x  (1.04-1.10)
+  breach notices, Apr-Jun            observed  1.24x   model  1.22x  (1.12-1.31)
+  breach notices, Jul-Sep            observed  1.52x   model  1.43x  (1.25-1.62)
+  health breaches, Jan-Oct           observed  1.03x   model  1.09x  (1.03-1.20)
 
 What the 2026 data did to the uncertain inputs (median and 80% range, before -> after):
-  pool depth, top-tier (years)       7.07 (2.00-24.93)  ->    7.72 (2.60-25.49)
-  pool depth, other (years)         15.50 (4.01-60.00)  ->   15.32 (4.29-59.11)
-  pool depth, legacy (years)        20.06 (4.99-79.88)  ->   19.52 (4.65-78.41)
-  scan intensity, top-tier           2.23 (1.00-5.00)  ->    2.32 (1.15-4.84)
-  scan intensity, other              0.65 (0.37-0.93)  ->    0.62 (0.36-0.91)
-  fix capacity, other (x 2025)       2.45 (1.20-4.99)  ->    2.41 (1.17-5.08)
+  pool depth, top-tier (years)       7.07 (2.00-24.93)  ->    7.51 (2.55-25.59)
+  pool depth, other (years)         15.50 (4.01-60.00)  ->   15.25 (4.30-61.82)
+  pool depth, legacy (years)        20.06 (4.99-79.88)  ->   19.69 (4.78-75.59)
+  scan intensity, top-tier           2.23 (1.00-5.00)  ->    2.28 (1.15-4.88)
+  scan intensity, other              0.65 (0.37-0.93)  ->    0.62 (0.36-0.92)
+  fix capacity, other (x 2025)       2.45 (1.20-4.99)  ->    2.33 (1.16-4.99)
   top-tier share of patches          0.09 (0.05-0.14)  ->    0.09 (0.05-0.14)
-  attacker uplift, known flaws       5.50 (1.00-29.93)  ->    2.47 (0.88-6.53)
-  attacker uplift, zero-days         2.73 (0.50-15.05)  ->    2.62 (0.69-8.33)
+  attacker uplift, known flaws       5.50 (1.00-29.93)  ->    2.60 (0.96-6.98)
+  attacker uplift, zero-days         2.73 (0.50-15.05)  ->    2.62 (0.67-8.22)
 
 === Stocks at the end of each period (share of the 2025 level)
                                                              2025             2026 YTD     Year to Nov 2027     Year to Nov 2028
-  Latent flaws left, top-tier code               1.00 (1.00-1.00)     0.67 (0.23-0.94)     0.07 (0.01-0.47)     0.03 (0.00-0.21)
-  Latent flaws left, other maintained            1.00 (1.00-1.00)     0.97 (0.82-1.09)     0.67 (0.17-0.96)     0.36 (0.04-0.87)
-  Latent flaws left, legacy                      1.00 (1.00-1.00)     1.02 (0.95-1.25)     0.97 (0.67-1.31)     0.87 (0.33-1.36)
-  Found-but-unfixed backlog, other maint.        1.00 (1.00-1.00)     3.47 (2.46-6.86)   16.02 (3.86-63.34)  25.42 (2.71-131.81)
-    same, in thousands of findings                       7 (4-15)           29 (14-50)         130 (25-392)         209 (18-827)
-  Known unfixed flaws, legacy                    1.00 (1.00-1.00)     1.08 (1.03-1.17)     1.61 (1.26-2.37)     2.43 (1.58-4.33)
+  Latent flaws left, top-tier code               1.00 (1.00-1.00)     0.67 (0.23-0.94)     0.08 (0.01-0.46)     0.03 (0.01-0.21)
+  Latent flaws left, other maintained            1.00 (1.00-1.00)     0.98 (0.82-1.09)     0.68 (0.17-0.97)     0.36 (0.04-0.89)
+  Latent flaws left, legacy                      1.00 (1.00-1.00)     1.02 (0.96-1.27)     0.97 (0.70-1.37)     0.87 (0.36-1.40)
+  Found-but-unfixed backlog, other maint.        1.00 (1.00-1.00)     3.53 (2.47-7.28)   16.94 (3.96-65.74)  27.04 (2.79-138.97)
+    same, in thousands of findings                       7 (4-14)           29 (15-50)         133 (27-384)         220 (19-794)
+  Known unfixed flaws, legacy                    1.00 (1.00-1.00)     1.08 (1.03-1.17)     1.62 (1.26-2.39)     2.49 (1.60-4.49)
   Check, not used in calibration: Glasswing's public ledger alone listed ~38 thousand findings in
   Nov 2026 with 217 marked fixed. Findings are not CVEs, so this is an order-of-magnitude check.
 
 === Flows and exploitation (2025 = 1), period averages
                                                              2025             2026 YTD     Year to Nov 2027     Year to Nov 2028
-  Flaws found (CVE-like)                         1.00 (1.00-1.00)     2.41 (2.11-2.76)    6.49 (3.90-11.45)    6.07 (2.51-13.96)
-  Patches shipped, top-tier                      1.00 (1.00-1.00)     3.82 (2.62-5.66)    6.42 (2.67-14.02)     2.81 (1.12-9.31)
-  Patches shipped, all                           1.00 (1.00-1.00)     1.86 (1.54-2.18)     3.97 (2.34-6.29)     3.84 (2.03-7.08)
-  Patch load people must absorb                  1.00 (1.00-1.00)     2.71 (2.08-3.77)     5.12 (2.99-9.24)     3.66 (1.99-7.24)
-  Zero-day exploitation                          1.00 (1.00-1.00)     1.30 (1.05-1.66)     2.17 (1.05-4.90)     2.80 (1.01-8.50)
-  Known-flaw exploitation                        1.00 (1.00-1.00)     3.61 (2.65-4.90)   18.36 (8.66-43.49)   26.36 (9.28-85.82)
-    legacy exploitation alone                    1.00 (1.00-1.00)     1.84 (1.31-2.60)    5.68 (2.82-12.03)   12.84 (5.04-37.71)
-  Attack index                                   1.00 (1.00-1.00)     1.88 (1.59-2.25)    6.41 (3.66-13.13)    9.25 (3.99-25.31)
+  Flaws found (CVE-like)                         1.00 (1.00-1.00)     2.41 (2.12-2.76)    6.47 (3.90-11.34)    6.10 (2.49-14.10)
+  Patches shipped, top-tier                      1.00 (1.00-1.00)     3.83 (2.63-5.66)    6.38 (2.65-14.40)     2.85 (1.15-9.65)
+  Patches shipped, all                           1.00 (1.00-1.00)     1.86 (1.53-2.18)     3.92 (2.32-6.35)     3.83 (1.98-7.23)
+  Patch load people must absorb                  1.00 (1.00-1.00)     2.70 (2.08-3.73)     5.04 (2.97-9.25)     3.62 (2.00-7.53)
+  Zero-day exploitation                          1.00 (1.00-1.00)     1.29 (1.05-1.65)     2.18 (1.05-4.84)     2.87 (1.02-8.46)
+  Known-flaw exploitation                        1.00 (1.00-1.00)     3.70 (2.69-5.07)   19.39 (9.17-46.43)  28.32 (10.08-91.55)
+    legacy exploitation alone                    1.00 (1.00-1.00)     1.89 (1.33-2.69)    5.95 (2.98-12.85)   13.74 (5.30-41.69)
+  Attack index                                   1.00 (1.00-1.00)     1.91 (1.60-2.28)    6.66 (3.83-13.71)    9.72 (4.31-27.07)
   Attack index in stage 5 (no flaw stock)                    1.00                 1.84                 7.92                    -
-  Organisations breached                         1.00 (1.00-1.00)     1.26 (1.12-1.46)     1.94 (1.33-3.71)     2.21 (1.42-5.20)
-  Major-outage rate                              1.00 (1.00-1.00)     1.37 (1.14-1.74)     1.60 (1.18-2.45)     1.30 (0.93-1.98)
+  Organisations breached                         1.00 (1.00-1.00)     1.29 (1.11-1.63)     2.13 (1.31-4.99)     2.48 (1.40-7.25)
+  Major-outage rate                              1.00 (1.00-1.00)     1.37 (1.15-1.72)     1.60 (1.18-2.44)     1.31 (0.94-1.98)
   Where known-flaw exploitation comes from (share of the total):
       top-tier patches not yet deployed                       25%                  46%                  44%                  23%
       other code: undeployed + leaked backlog                  40%                  36%                  46%                  61%
@@ -53,54 +56,54 @@ What the 2026 data did to the uncertain inputs (median and 80% range, before -> 
 
 === Per US adult, per year
                                                              2025             2026 YTD     Year to Nov 2027     Year to Nov 2028
-  At least one serious harm                         20.8% (16-30)        25.7% (19-38)        33.9% (25-50)        36.9% (27-53)
-  Serious outage                                      6.0% (1-17)          8.1% (2-24)          9.6% (2-28)          7.8% (2-24)
-  Fraudulent card charge                            21.9% (18-26)        24.1% (19-29)        28.8% (22-40)        30.3% (23-46)
-  Account taken over                                   8.0% (7-9)          9.4% (8-11)        12.6% (10-18)        14.5% (10-23)
-  Loses money to a scam                                5.9% (5-7)           7.2% (6-9)         10.1% (7-14)         12.4% (8-19)
-  Home device compromised                              2.2% (1-5)           3.3% (1-8)          6.8% (3-19)         11.5% (4-39)
-  Care disrupted                                       1.4% (1-4)           1.8% (1-5)           3.0% (1-9)          3.4% (1-11)
-  Internet down 4h+                                  20.1% (4-52)         29.2% (7-61)        40.4% (12-74)        37.0% (10-74)
-  Banking down 4h+ (with cascade)                   24.3% (11-43)        32.3% (15-53)        41.7% (21-68)        39.6% (18-69)
-  Fuel affected: 1 in                                         367                  276                  200                  154
-  Water affected: 1 in                                      9,623                  778                  462                  325
-  Power affected: 1 in                                          -                7,792                5,121                3,578
+  At least one serious harm                         20.7% (16-31)        25.9% (19-39)        34.7% (25-51)        37.8% (27-56)
+  Serious outage                                      5.8% (1-17)          7.9% (2-23)          9.4% (2-28)          7.6% (2-24)
+  Fraudulent card charge                            22.0% (18-27)        24.3% (19-30)        29.7% (22-45)        31.4% (23-52)
+  Account taken over                                   8.0% (7-9)          9.5% (8-12)         13.0% (9-20)        15.0% (11-26)
+  Loses money to a scam                                6.0% (5-7)           7.3% (6-9)         10.3% (8-14)         12.7% (9-19)
+  Home device compromised                              2.2% (1-5)           3.3% (1-8)          7.0% (3-20)         12.0% (4-40)
+  Care disrupted                                       1.4% (1-4)           1.9% (1-5)           3.1% (1-9)          3.6% (1-11)
+  Internet down 4h+                                  20.6% (3-53)         29.8% (8-61)        42.4% (13-76)        40.3% (11-80)
+  Banking down 4h+ (with cascade)                   24.3% (11-44)        32.5% (16-53)        43.5% (22-71)        42.3% (20-75)
+  Fuel affected: 1 in                                         398                  268                  192                  140
+  Water affected: 1 in                                      9,816                  762                  457                  307
+  Power affected: 1 in                                          -                7,475                4,794                4,371
   Stage 5 serious harm, year to Nov 2027                                                              39.9%
 
 === Has the patch wave peaked?
-  Patch load people absorb   peaked before Dec 2026: 13%   before Dec 2027: 85%   still rising at Nov 2028: 8%
-  Top-tier patches shipped   peaked before Dec 2026: 21%   before Dec 2027: 90%   still rising at Nov 2028: 5%
+  Patch load people absorb   peaked before Dec 2026: 13%   before Dec 2027: 85%   still rising at Nov 2028: 9%
+  Top-tier patches shipped   peaked before Dec 2026: 22%   before Dec 2027: 90%   still rising at Nov 2028: 5%
 
 === Does pool depth matter? Calibrated draws split into the shallowest and deepest third
                                       attack 27  attack 28  zero-day 28  load 28  harm 27  harm 28
-  shallowest third                        5.75x      8.02x        2.41x    3.09x    33.1%    35.8%
-  deepest third                           7.05x     10.34x        3.11x    4.55x    35.0%    38.1%
+  shallowest third                        6.12x      8.63x        2.54x    3.03x    33.8%    36.5%
+  deepest third                           7.30x     11.11x        3.19x    4.61x    35.3%    38.6%
 
 === Quarterly path, weighted medians (month 0 = mid-2025, 17 = now)
   month       0      3      6      9     12     15     18     21     24     27     30     33     36     39
-  UT       1.00   1.00   1.00   0.98   0.94   0.81   0.59   0.35   0.18   0.10   0.06   0.05   0.04   0.03
-  UO       1.00   1.00   1.00   1.00   1.00   0.99   0.96   0.91   0.83   0.74   0.64   0.55   0.47   0.40
-  UL       1.00   1.00   1.00   1.01   1.01   1.02   1.02   1.01   1.00   0.99   0.97   0.95   0.92   0.89
-  KO_yr    0.15   0.15   0.16   0.19   0.26   0.41   0.72   1.19   1.75   2.35   2.90   3.44   3.89   4.19
-  KL       1.00   1.00   1.00   1.01   1.02   1.05   1.10   1.19   1.32   1.49   1.68   1.88   2.09   2.29
-  fixT     1.00   1.10   1.41   2.18   3.78   6.13   7.78   7.49   5.92   4.26   3.28   2.79   2.54   2.40
-  patch    1.00   1.03   1.12   1.33   1.82   2.62   3.45   3.97   4.16   4.13   4.04   3.90   3.78   3.69
-  load     1.00   1.06   1.25   1.71   2.67   4.12   5.33   5.51   5.05   4.46   4.01   3.71   3.49   3.34
-  Ez       1.00   1.02   1.07   1.16   1.30   1.49   1.71   1.98   2.26   2.51   2.68   2.78   2.82   2.87
-  Ek       1.00   1.07   1.29   1.82   3.12   6.13  11.52  17.21  20.35  22.24  23.15  24.80  26.72  28.45
-  A        1.00   1.04   1.13   1.33   1.76   2.66   4.22   5.86   7.10   7.83   8.31   8.84   9.39  10.02
+  UT       1.00   1.00   1.00   0.99   0.94   0.82   0.59   0.35   0.19   0.10   0.07   0.05   0.04   0.03
+  UO       1.00   1.00   1.00   1.00   1.00   0.99   0.96   0.91   0.84   0.75   0.65   0.56   0.48   0.41
+  UL       1.00   1.00   1.00   1.01   1.01   1.02   1.02   1.01   1.00   0.99   0.97   0.94   0.92   0.89
+  KO_yr    0.15   0.15   0.16   0.19   0.26   0.41   0.74   1.20   1.76   2.40   2.99   3.58   3.97   4.33
+  KL       1.00   1.00   1.00   1.01   1.02   1.05   1.10   1.19   1.32   1.49   1.70   1.90   2.12   2.35
+  fixT     1.00   1.10   1.41   2.19   3.79   6.08   7.74   7.41   5.92   4.23   3.31   2.86   2.60   2.42
+  patch    1.00   1.03   1.12   1.34   1.81   2.63   3.43   3.92   4.09   4.07   4.03   3.91   3.78   3.70
+  load     1.00   1.06   1.25   1.71   2.68   4.10   5.25   5.47   4.92   4.34   3.92   3.69   3.51   3.40
+  Ez       1.00   1.02   1.07   1.16   1.29   1.47   1.70   1.99   2.27   2.54   2.72   2.83   2.89   2.95
+  Ek       1.00   1.07   1.29   1.83   3.20   6.35  11.92  17.97  21.71  23.42  24.41  26.37  29.15  31.54
+  A        1.00   1.04   1.13   1.34   1.78   2.71   4.30   6.06   7.36   8.12   8.70   9.29   9.92  10.64
 
 === What changes the path from here (medians; levers change from Dec 2026)
   scenario                                        attack  attack   0-day   known  outage  outage    harm    harm
                                                     2027    2028    2028    2028    2027    2028    2027    2028
-  central case                                     6.41x   9.25x   2.80x  26.36x   1.60x   1.30x   33.3%   36.3%
-  AI code volume stops growing now                 6.34x   8.71x   2.59x  24.86x   1.59x   1.26x   33.2%   35.8%
-  AI-written code twice as flawed                  6.75x  10.58x   3.34x  29.46x   1.64x   1.38x   33.7%   37.3%
-  strong pre-ship scanning everywhere              6.29x   8.50x   2.55x  24.03x   1.58x   1.24x   33.2%   35.5%
-  long tail scanned as hard as top tier            7.56x  10.89x   2.68x  33.18x   1.63x   1.31x   34.5%   37.3%
-  long-tail fix capacity tripled                   7.16x   9.77x   2.41x  29.45x   1.73x   1.44x   34.5%   37.3%
-    both of the above                              9.31x  11.00x   2.02x  36.47x   1.89x   1.46x   36.6%   38.1%
-  patches deployed four times faster               4.89x   6.55x   2.80x  15.42x   1.60x   1.30x   32.1%   34.4%
-    all three: scan, fix, deploy                   6.68x   6.49x   2.02x  18.26x   1.89x   1.46x   34.9%   35.5%
-  legacy retired twice as fast                     6.35x   8.99x   2.80x  25.28x   1.60x   1.30x   33.3%   36.2%
-  outage sensitivity as in stage 5 (0.3-0.8)       6.41x   9.25x   2.80x  26.36x   2.04x   1.57x   35.4%   37.5%
+  central case                                     6.66x   9.72x   2.87x  28.32x   1.60x   1.31x   34.3%   37.2%
+  AI code volume stops growing now                 6.59x   9.24x   2.66x  27.06x   1.59x   1.27x   34.2%   36.6%
+  AI-written code twice as flawed                  6.99x  11.16x   3.42x  32.21x   1.65x   1.39x   34.7%   38.3%
+  strong pre-ship scanning everywhere              6.51x   8.98x   2.57x  26.35x   1.58x   1.24x   34.1%   36.4%
+  long tail scanned as hard as top tier            7.95x  11.69x   2.74x  36.10x   1.63x   1.32x   35.2%   38.1%
+  long-tail fix capacity tripled                   7.44x  10.23x   2.48x  31.74x   1.75x   1.45x   35.4%   38.3%
+    both of the above                              9.73x  11.80x   2.11x  39.28x   1.89x   1.47x   37.5%   38.9%
+  patches deployed four times faster               5.05x   6.95x   2.87x  16.92x   1.60x   1.31x   32.8%   35.2%
+    all three: scan, fix, deploy                   6.90x   7.13x   2.11x  20.12x   1.89x   1.47x   35.7%   36.2%
+  legacy retired twice as fast                     6.61x   9.51x   2.87x  27.28x   1.60x   1.31x   34.3%   37.0%
+  outage sensitivity as in stage 5 (0.3-0.8)       6.66x   9.72x   2.87x  28.32x   2.02x   1.56x   36.3%   38.4%

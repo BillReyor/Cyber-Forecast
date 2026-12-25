@@ -19,7 +19,7 @@ Exploitation draws on the stocks:
   known-flaw attacks   attacker capability x (patched-but-undeployed + leaked backlog + legacy known)
 Patches shipped are the load organisations must absorb, which drives change-failure outages.
 
-Calibrated by importance weighting on nine 2026 observations (data to 23 Dec 2026). Time is months since mid-2025.
+Calibrated by importance weighting on 12 observations from 2026 (data to 23 Dec 2026). Time is months since mid-2025.
 Run:  python3 flaw_stock_mc.py     (needs the stage 1-5 scripts alongside; QUICK=1 skips scenarios)
 """
 import contextlib
@@ -104,6 +104,15 @@ F = dict(
     # [JUDGMENT] patch load -> change-failure outages. Stage 5 used 0.3-0.8 on disclosure
     #   counts; the load here weights top-tier vendors more heavily, so the range is lower.
     e_load=U(0.2, 0.6),
+    # --- from break-in to published count
+    # [DATA->JUDGMENT] months from break-in to the notice being logged. ITRC files a breach under the
+    #   date it was entered, "rather than the date the event occurred"; notices commonly take months.
+    lag_n=U(1, 7),
+    # [JUDGMENT] growth in the count that is not growth in break-ins (new state notice laws, vaguer
+    #   and more widely shared notices), complete by Sep 2026. Centred on none, 80% range 0.67-1.5x.
+    #   [DATA] why it is allowed: notices naming a cyberattack were flat (628 a quarter in H1 2026,
+    #   621 in Q3) while those giving no cause went from about 200 a quarter to 549.
+    rep_n=lognorm(1 / 1.5, 1.5),
 )
 LEVERS = ("x_T", "x_O", "cap_T", "cap_O", "g_fix", "ps_T", "ps_O", "d_ai", "unmaint", "retire", "s_max")
 TRACE = ("UT", "UO", "UL", "KO_yr", "KL", "fixT", "patch", "load", "Ez", "Ek", "A")
@@ -139,6 +148,7 @@ def simulate(f=F, f2=None, ai=AI, trace=False):
     patch_prev = one.copy()
     acc = {w: {k: np.zeros(N) for k in KEYS} for w in WIN}
     cnt = {w: 0 for w in WIN}
+    xm = np.zeros((18, N)) if trace else None      # attack pressure on breaches, month by month to Dec 2026
     snap, tr = {}, {k: [] for k in TRACE}
     best, t_peak, tbest, tT_peak = np.zeros(N), np.zeros(N), np.zeros(N), np.zeros(N)
     aug, late, n_aug, n_late = np.zeros(N), np.zeros(N), 0, 0
@@ -178,6 +188,8 @@ def simulate(f=F, f2=None, ai=AI, trace=False):
         vals = dict(Ez=Ez, Ek=Ek, A=0.76 * Ez + 0.24 * Ek, patch=patch,
                     found=(f["s_T"] * discT + (1 - f["s_T"]) * discO) * 12, fixT=fT, load=load,
                     Eleg=an * KL, EkT=EkT, EkO=EkO, EkL=EkL)
+        if trace and t < 18:
+            xm[int(t + 1e-9)] += (f["omega"] * vals["Ek"] + (1 - f["omega"]) * vals["Ez"]) * DT
         for w, (lo, hi) in WIN.items():
             if lo <= t < hi:
                 for k in KEYS:
@@ -217,7 +229,7 @@ def simulate(f=F, f2=None, ai=AI, trace=False):
     out["2025"] = dict({k: one for k in KEYS}, EkT=f["b_T"], EkO=b_O, EkL=f["b_L"])
     snap["2025"] = dict(UT=one, UO=one, UL=one, KO=one, KO_yr=KO0 * (1 - f["s_T"]), KL=one)
     return dict(per=out, snap=snap, aug=aug / n_aug, late=late / n_late, t_peak=t_peak,
-                tT_peak=tT_peak, trace=tr)
+                tT_peak=tT_peak, trace=tr, xm=xm)
 
 
 R = simulate(trace=True)
@@ -238,15 +250,34 @@ R = simulate(trace=True)
 # [DATA->JUDGMENT] top-tier fix volume late 2026 ~8x: Microsoft above 12x (Sep 963, Oct 1,407,
 #   Nov 1,090, Dec 1,322), Mozilla "more than seven times" since February (20x in April),
 #   Oracle ~4-5x.
-# [DATA] ITRC: 3,064 US data compromises Jan-Sep 2026 (Q3: 1,266 vs 830). That is 1.23x the 2025
-#   monthly average and 1.19x Jan-Sep 2025. Seen through secondary coverage; newer state notice
-#   laws may inflate the count, so the error is widened from 0.08 to 0.10.
+# [DATA] US data compromises by quarter: 774, 1,029 (ITRC H1 2026 report) and 1,266 (Q3, through
+#   secondary coverage), against 3,321 / 4 = 830 in 2025. Fitted quarter by quarter, after the
+#   notice delay and any growth in reporting. Error 0.13: quarters scattered by 0.11 in 2024-25,
+#   when there was no trend to speak of, plus a little for the 2025 base.
+# [DATA->JUDGMENT] a second, independent count: health breaches of 500+ people reported to HHS were
+#   699 in Jan-Oct 2026 against 690 a year before (HIPAA Journal), 1.03x the 2025 monthly average.
+#   One sector with its own notice rules, so it gets a wide error, 0.20.
 go_y, go_step, theta, sv = P5["go_y"], P5["go_step"], P5["theta"], P5["sv"]
 
 
 def breach(per, go, f=F):
     x = f["omega"] * per["Ek"] + (1 - f["omega"]) * per["Ez"]
     return sv * x ** theta + (1 - sv) * go
+
+
+def notices(months, reporting=True, f=F):
+    """Breach notices logged per month, 2025 = 1, averaged over the given months since mid-2025."""
+    xm, ix, tot = R["xm"], np.arange(N), 0.0
+    for m in months:
+        u = m + 0.5 - f["lag_n"]                       # when the break-in happened
+        k = np.clip(u - 0.5, 0, 16.999)
+        i = k.astype(int)
+        x = (1 - (k - i)) * xm[i, ix] + (k - i) * xm[i + 1, ix]
+        y = u / 11.5
+        go = go_y ** np.clip(y, 0, 1) * go_step ** np.maximum(y - 1, 0)
+        n = sv * x ** theta + (1 - sv) * go
+        tot = tot + n * (f["rep_n"] ** np.clip((m + 0.5 - 6) / 9, 0, 1) if reporting else 1)
+    return tot / len(months)
 
 
 OBS = [("zero-day exploitation, Jan-Aug", R["per"]["cal"]["Ez"], 1.375, 0.15),
@@ -257,7 +288,10 @@ OBS = [("zero-day exploitation, Jan-Aug", R["per"]["cal"]["Ez"], 1.375, 0.15),
        ("flaws found, Sep-Nov", R["per"]["aut"]["found"], 4.09, 0.20),
        ("top-tier patches, Aug-Nov", R["late"], 8.0, 0.60),
        ("all exploitation, Sep-Nov", R["per"]["aut"]["A"], 2.35, 0.30),
-       ("breach volume, Jan-Sep", breach(R["per"]["cal9"], go_y), 1.21, 0.10)]
+       ("breach notices, Jan-Mar", notices(range(6, 9)), 774 / 830.25, 0.13),
+       ("breach notices, Apr-Jun", notices(range(9, 12)), 1029 / 830.25, 0.13),
+       ("breach notices, Jul-Sep", notices(range(12, 15)), 1266 / 830.25, 0.13),
+       ("health breaches, Jan-Oct", notices(range(6, 16), reporting=False), 1.03, 0.20)]
 logw = np.zeros(N)
 for _, model, obs, sd in OBS:
     logw += -0.5 * ((np.log(np.maximum(model, 1e-9)) - np.log(obs)) / sd) ** 2
@@ -340,7 +374,7 @@ for p in PER:
     IND[p]["any_serious_harm"] = 1 - miss
 
 # ------------------------------------------------------------------- REPORT
-print(f"{N:,} draws, calibrated on nine 2026 observations. Effective sample size {ESS:,.0f}.\n")
+print(f"{N:,} draws, calibrated on {len(OBS)} 2026 observations. Effective sample size {ESS:,.0f}.\n")
 print("Calibration fit (weighted median of the model vs observed):")
 for name, model, obs, sd in OBS:
     print(f"  {name:34s} observed {obs:5.2f}x   model {wq(model,50):5.2f}x  ({wq(model,10):.2f}-{wq(model,90):.2f})")

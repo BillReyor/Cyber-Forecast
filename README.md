@@ -4,12 +4,12 @@ How likely is it that a cyberattack or a software failure will seriously disrupt
 American's life over the next two years? This project estimates that with a simulation, and keeps
 score of its own predictions.
 
-**In the year to November 2027, about 39% of US adults are expected to face at least one serious cyber
-harm, up from about 21% in 2025.** The plausible range is wide: 27% to 62%.
+**In the year to November 2027, about 40% of US adults are expected to face at least one serious cyber
+harm, up from about 21% in 2025.** The plausible range is wide: 28% to 65%.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/headline-dark.svg">
-  <img alt="Chance of at least one serious cyber harm per US adult: 21% in 2025, 26% in January to November 2026, 39% in the year to November 2027 and 48% in the year to November 2028, each with a wide range" src="charts/headline-light.svg">
+  <img alt="Chance of at least one serious cyber harm per US adult: 21% in 2025, 27% in January to November 2026, 40% in the year to November 2027 and 50% in the year to November 2028, each with a wide range" src="charts/headline-light.svg">
 </picture>
 
 A "serious harm" is any of these: losing money to a scam, having an account taken over, an outage
@@ -36,14 +36,14 @@ failures add most of it.
 </picture>
 
 The chart shows averages, which a few very bad outcomes pull up. The middle estimate of the total is
-$444 billion for 2025, $791 billion for the year to November 2027 (range $608 billion to $1.2
+$441 billion for 2025, $809 billion for the year to November 2027 (range $607 billion to $1.3
 trillion) and about $1.0 trillion for the year after.
 
 ### People without savings are least able to absorb it
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/income-dark.svg">
-  <img alt="Share of adults who are hit by a serious harm and could not cover a 400 dollar emergency from cash: 35% under 25,000 dollars of family income, falling to 5% at 100,000 dollars or more" src="charts/income-light.svg">
+  <img alt="Share of adults who are hit by a serious harm and could not cover a 400 dollar emergency from cash: 36% under 25,000 dollars of family income, falling to 5% at 100,000 dollars or more" src="charts/income-light.svg">
 </picture>
 
 The chance of being hit differs only modestly by income. The chance of being hit *with nothing to fall
@@ -81,8 +81,9 @@ flowchart TD
    fixes causes outages of its own.
 4. **Let things feed back.** Worn-out defenders patch more slowly, stolen data piles up, and criminals
    reinvest what they take.
-5. **Match 2026.** Runs are weighted by how well they fit nine observations from 2026, including new
-   flaws, exploited flaws and data breaches.
+5. **Match 2026.** Runs are weighted by how well they fit twelve observations from 2026, including new
+   flaws, exploited flaws and data breaches. Breach counts get special care: a notice is often logged
+   months after the break-in, and counts can rise because reporting changed. The model allows for both.
 6. **Allow for being wrong about the trend.** In a share of runs, 2026 was a one-off jump and AI stops
    getting better at this.
 
@@ -98,10 +99,11 @@ The model was fitted to January-August 2026 only, then asked to predict the foll
 | Typical miss, September-November | Model | "Same as August" | "The trend continues" |
 | --- | --- | --- | --- |
 | New software flaws | 13% | 36% | 13% |
-| Flaws added to CISA's exploited list | **17%** | 35% | 38% |
+| Flaws added to CISA's exploited list | **18%** | 35% | 38% |
 
 It clearly beats both simple guesses on exploited flaws, and ties with a plain trend line on new
-flaws. It was too low on US data breaches in the third quarter: 1,256 against a prediction of 1,028.
+flaws. It leaned low on US data breaches in the third quarter: 1,256 against a prediction of 1,073, though
+within its range of 873 to 1,322.
 
 Real predictions for 2027 are saved in [`forecast_log/`](forecast_log/) and will be scored as the
 numbers come in.
@@ -115,6 +117,9 @@ numbers come in.
   autumn of 2026.
 - **The headline cannot be checked directly.** No one counts how many adults suffer "at least one
   serious cyber harm".
+- **Nobody knows how much of the rise in breaches is real.** In the third quarter of 2026, more than 40%
+  of the counted breaches came with no stated cause, and health breaches reported to the government
+  barely rose. The model treats part of the increase as reporting, which is a judgment.
 - **The second year is much less certain than the first.** Quote the range, not just the middle.
 - **Group differences are not causes.** Results by income, race and town come from differences in
   savings and past losses.
@@ -133,7 +138,7 @@ sh run_all.sh final    # the headline, town and cost results only, roughly 5 min
 
 Reports are written to `out/`. Compare them with [`expected/`](expected/), which holds the results
 shown here. Small differences between computers are normal. Different random seeds move the 2027
-headline by about 0.1 points and the 2028 one by about 1 point.
+and 2028 headlines by about 1 point.
 
 To try your own assumptions, change the numbers in a script and run it again. `SEED=1 sh run_all.sh`
 uses a different random seed.
@@ -177,7 +182,10 @@ name, and never overwrites an old one.
 
 - **Flaws and attacks:** [NVD](https://nvd.nist.gov), [CISA's exploited-flaw
   list](https://www.cisa.gov/known-exploited-vulnerabilities-catalog), Google Threat Intelligence, the
-  Identity Theft Resource Center and Verizon's breach report.
+  [Identity Theft Resource Center](https://www.idtheftcenter.org/wp-content/uploads/2026/07/ITRC-H1-2026-Data-Breach-Report.pdf),
+  health breaches reported to HHS (via [HIPAA
+  Journal](https://www.hipaajournal.com/october-2026-healthcare-data-breach-report/)) and Verizon's
+  breach report.
 - **People and money:** Pew Research Center, Gallup, the Federal Reserve's household survey, FBI, FTC
   and Gartner.
 - **Hartford County towns:** [DataHaven](https://github.com/CT-Data-Haven/2024acs), from the American

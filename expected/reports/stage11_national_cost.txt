@@ -2,53 +2,53 @@
 
 === Bottom line (median and 10th-90th percentile)
                                                                   2025    2026 (annual rate)      year to Nov 2027      year to Nov 2028
-  Spent on defence                                   $252B ($221-288B)     $292B ($253-343B)     $350B ($296-439B)     $369B ($313-462B)
-  Cost of failure                                    $187B ($143-263B)     $249B ($183-357B)     $431B ($276-775B)   $625B ($330-1,692B)
-  Total                                              $444B ($384-524B)     $547B ($463-664B)   $791B ($608-1,163B) $1,006B ($679-2,107B)
-  Total as a share of the economy                                 1.4%                  1.7%                  2.3%                  2.8%
-  Total per household                                           $3,440                $4,230                $6,120                $7,790
-  Failure cost per $1 of defence                                  0.75                  0.85                  1.22                  1.68
-  Chance failure costs more than defence                           14%                   29%                   70%                   86%
-  Chance the total passes $1 trillion                               0%                    0%                   20%                   51%
+  Spent on defence                                   $252B ($221-288B)     $293B ($253-342B)     $352B ($297-437B)     $371B ($315-461B)
+  Cost of failure                                    $184B ($140-259B)     $251B ($182-366B)     $448B ($273-883B)   $666B ($324-2,087B)
+  Total                                              $441B ($384-521B)     $549B ($461-671B)   $809B ($607-1,268B) $1,050B ($675-2,467B)
+  Total as a share of the economy                                 1.4%                  1.7%                  2.4%                  2.9%
+  Total per household                                           $3,410                $4,250                $6,260                $8,130
+  Failure cost per $1 of defence                                  0.74                  0.86                  1.26                  1.78
+  Chance failure costs more than defence                           14%                   30%                   71%                   85%
+  Chance the total passes $1 trillion                               0%                    0%                   25%                   54%
 
 === Line by line (means, so the lines add up)
                                                                   2025    2026 (annual rate)      year to Nov 2027      year to Nov 2028
-  Products and services bought                                     103                   117                   141                   159
-  In-house security staff                                          110                   115                   131                   141
+  Products and services bought                                     103                   117                   141                   160
+  In-house security staff                                          110                   115                   132                   142
   Patching and change work                                          27                    49                    72                    62
   Insurance overhead                                                 4                     5                     6                     6
-  Federal, not counted above                                        10                    10                    12                    12
-    defence, total                                                 254                   296                   361                   381
-  Households: fraud and scams (net)                                 58                    74                   130                   284
-  Card fraud borne by banks and shops                               14                    15                    22                    30
-  Organisations: breaches, ransomware, recovery                     99                   131                   268                   543
-  Outages from failed changes                                       22                    32                    53                    61
-  Knock-on cost: supply, care, utilities                             5                     9                    17                    35
+  Federal, not counted above                                         9                    10                    11                    12
+    defence, total                                                 254                   296                   362                   382
+  Households: fraud and scams (net)                                 57                    75                   141                   320
+  Card fraud borne by banks and shops                               14                    16                    23                    34
+  Organisations: breaches, ransomware, recovery                     96                   132                   307                   654
+  Outages from failed changes                                       21                    31                    54                    65
+  Knock-on cost: supply, care, utilities                             5                     9                    19                    42
   Rare events (worms, state action)                                  0                     0                    15                    21
-    failure, total                                                 197                   262                   504                   975
-    total                                                          451                   558                   865                 1,356
+    failure, total                                                 194                   264                   559                 1,135
+    total                                                          448                   560                   921                 1,517
 
 === The two forecast years together (Nov 2026 - Nov 2028)
-  total                      $1,801B ($1,303-3,238B)
-    defence                  $720B ($611-897B)
-    failure                  $1,057B ($619-2,466B)
-  above two years at the 2025 rate   $893B ($470-2,280B)
-  growth 2025 -> year to Nov 2028:  defence x1.46 (1.32-1.73),  failure x3.15 (1.89-8.22),  total x2.22
-    Products and services bought                   x1.50 (1.40-1.78)
-    In-house security staff                        x1.24 (1.14-1.47)
-    Patching and change work                       x2.09 (1.50-3.40)
-    Households: fraud and scams (net)              x3.01 (1.80-7.35)
-    Organisations: breaches, ransomware, recovery  x3.33 (1.94-9.97)
-    Outages from failed changes                    x2.11 (1.10-5.62)
-  share of the rise in the total (2025 -> year to Nov 2028) that is failure cost: 86%
-  households' fraud losses, year to Nov 2027: $116B ($77-189B); per household $898 (2025: $432)
+  total                      $1,870B ($1,297-3,768B)
+    defence                  $725B ($613-894B)
+    failure                  $1,126B ($612-2,949B)
+  above two years at the 2025 rate   $965B ($466-2,780B)
+  growth 2025 -> year to Nov 2028:  defence x1.47 (1.32-1.74),  failure x3.40 (1.93-10.55),  total x2.31
+    Products and services bought                   x1.51 (1.40-1.79)
+    In-house security staff                        x1.25 (1.14-1.48)
+    Patching and change work                       x2.07 (1.49-3.40)
+    Households: fraud and scams (net)              x3.15 (1.82-8.60)
+    Organisations: breaches, ransomware, recovery  x3.68 (1.94-12.66)
+    Outages from failed changes                    x2.19 (1.08-5.85)
+  share of the rise in the total (2025 -> year to Nov 2028) that is failure cost: 88%
+  households' fraud losses, year to Nov 2027: $119B ($78-203B); per household $921 (2025: $431)
 
 === Checks
-  drivers (median index, 2025 = 1):  breaches 1.26/2.17/3.17   outages 1.37/1.91/1.88   patch load 2.72/4.71/3.32   attack 1.88/5.25/6.70
-  fraud rate index (scam + takeover): 1.20/1.78/2.42;  model's 2026 household loss $72B ($53-99B) vs 2025 $56B ($42-75B) (reported losses grew 25-26% in 2025)
+  drivers (median index, 2025 = 1):  breaches 1.29/2.35/3.52   outages 1.37/1.91/1.96   patch load 2.70/4.69/3.36   attack 1.90/5.41/7.03
+  fraud rate index (scam + takeover): 1.21/1.81/2.52;  model's 2026 household loss $72B ($53-101B) vs 2025 $56B ($42-76B) (reported losses grew 25-26% in 2025)
   US products and services 2025: $102B ($91-115B)  (Gartner worldwide $217.7B)
   insured claims paid 2025 (~$5.0B) as a share of F3: 6% at the median
-  reported consumer losses 2025 (FBI $20.9B, FTC $15.9B) as a share of F1: 37% and 28%
+  reported consumer losses 2025 (FBI $20.9B, FTC $15.9B) as a share of F1: 38% and 29%
   what moves the year-to-Nov-2027 total most (rank correlation):
     breach index, year to Nov 2027         +0.82
     fraud rate index                       +0.76
@@ -58,6 +58,6 @@
     patching 2025 cost                     +0.10
     household 2025 loss (F1 base)          +0.10
     outage 2025 cost                       +0.09
-  if organisations' losses are at the low / high end of the range: year-to-Nov-2027 total $748B / $1,014B (means)
+  if organisations' losses are at the low / high end of the range: year-to-Nov-2027 total $772B / $1,124B (means)
 
 wrote national_cost_results.json

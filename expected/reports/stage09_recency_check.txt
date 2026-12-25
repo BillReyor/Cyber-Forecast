@@ -1,28 +1,28 @@
 How the model's 2025 base rates compare with the eight years before the window they came from
   chain                 model rate/yr  expected 2016-23  recalled 2016-23  chance of that few
-  Blood supply                   0.81               6.5                 0                3.0%
-  Medical devices                0.73               5.9                 2               19.2%
-  Medicines (pharmacy)           0.88               7.1                 1                5.7%
-  Food distribution              1.18               9.4                 6               37.4%
-  Pay                            0.32               2.6                 2               61.1%
+  Blood supply                   0.79               6.3                 0                3.0%
+  Medical devices                0.72               5.8                 2               19.5%
+  Medicines (pharmacy)           0.89               7.1                 1                5.5%
+  Food distribution              1.19               9.6                 6               36.6%
+  Pay                            0.31               2.5                 2               61.7%
 
 Headline: at least one serious harm per adult, per year
                                                in sequence 2027     coupled 2027   in sequence 2028     coupled 2028
-  As delivered                                    35.8% (26-52)    41.0% (28-65)      38.6% (28-56)    53.1% (33-89)
-  1. base rates blended with the long run         35.6% (26-52)    41.7% (29-66)      38.5% (28-56)    55.2% (34-91)
-  2. + 2026 surges fade further                   35.6% (26-52)    41.8% (29-66)      38.4% (28-56)    55.1% (33-91)
-  3. + chance 2026 was a one-off step             34.2% (25-51)    39.2% (27-62)      36.3% (26-53)    48.2% (29-84)
-     (if 2026 was a one-off step, for certain)      32.2% (24-47)    35.0% (25-53)      32.8% (25-47)    38.0% (25-60)
+  As delivered                                    36.4% (26-54)    41.8% (29-67)      39.1% (29-59)    54.9% (33-96)
+  1. base rates blended with the long run         36.4% (26-54)    42.5% (29-70)      39.0% (29-59)    56.9% (34-97)
+  2. + 2026 surges fade further                   36.3% (26-54)    42.6% (29-70)      39.3% (29-59)    57.0% (34-97)
+  3. + chance 2026 was a one-off step             35.0% (26-52)    40.1% (28-65)      37.0% (27-54)    49.7% (30-88)
+     (if 2026 was a one-off step, for certain)      33.1% (24-48)    35.8% (26-54)      33.3% (25-48)    39.0% (25-63)
 
 Other figures (as delivered -> recency-corrected)
-  attack index, 2027 (x 2025):          6.6 -> 5.3   (one-off step world: 3.5)
-  coupled 2028 reaches 50%:             56% -> 46%
+  attack index, 2027 (x 2025):          6.9 -> 5.4   (one-off step world: 3.7)
+  coupled 2028 reaches 50%:             58% -> 49%
   self-spreading attack next year:      20% -> 27%
-  at least one large supply incident:   98% -> 93%   (2025: 82% -> 74%)
-     Blood supply           73% -> 51%
-     Medical devices        60% -> 39%
-     Medicines (pharmacy)   37% -> 29%
-     Food distribution      62% -> 62%
-     Refrigerated stock     25% -> 15%
-     Pay                    28% -> 28%
-  after reimbursement, coupled 2027/28: 31.9% / 41.3%  ->  30.5% / 37.1%
+  at least one large supply incident:   99% -> 93%   (2025: 82% -> 72%)
+     Blood supply           73% -> 52%
+     Medical devices        60% -> 41%
+     Medicines (pharmacy)   38% -> 30%
+     Food distribution      64% -> 66%
+     Refrigerated stock     26% -> 14%
+     Pay                    29% -> 31%
+  after reimbursement, coupled 2027/28: 32.6% / 42.9%  ->  31.2% / 38.5%

@@ -8,13 +8,14 @@ Scorecard: does the model predict things that get counted?
 
 Series: cve   CVEs published (NVD, rejected excluded)      <- model's flaws-found index
         kev   additions to CISA's exploited list           <- model's exploitation index
-        itrc  US data compromises, by quarter (ITRC)       <- model's breach index
+        itrc  US data compromises, by quarter (ITRC)       <- model's breach index, delayed, times
+                                                              growth in reporting
 Each index is turned into a count by scaling: prediction = index / index over the anchor period x
 count over the anchor period. The anchor is the last three months known (all known quarters for
 itrc). So the test is about growth from there, not the level.
 Ranges add month-to-month noise, measured as the scatter of the counts around their own trend.
 Limits: this is a backtest of the fit, not a blind forecast. The input ranges, and the way new flaws
-are modelled, were chosen by someone who had seen the autumn. Four months of two series is also a
+and breach notices are modelled, were chosen by someone who had seen the autumn. Four months of two series is also a
 small sample. The saved forecasts are the real test.
 Run:  python3 scorecard.py [log YYYY-MM-DD]     (needs the stage 1-9 scripts alongside)
 """
@@ -44,7 +45,15 @@ def tidx(p):                                  # months since mid-2025 covered by
     y, r = int(p[:4]), p[5:]
     ms = range(3 * int(r[1]) - 2, 3 * int(r[1]) + 1) if r[0] == "Q" else [int(r)]
     return [12 * (y - 2025) + m - 7 for m in ms]
-idx = lambda s, ps: np.mean([M[t][KEY[s]] for p in ps for t in tidx(p)], axis=0)
+_T = sorted(M)
+def logged(t):                                # breach notices logged in month t: earlier break-ins x reporting
+    u = np.clip(t - s7.F["lag_n"], _T[0], _T[-1] - 1e-6)
+    i, out = np.floor(u).astype(int), np.zeros(N)
+    for k in np.unique(i):
+        j = i == k
+        out[j] = (M[k]["B"][j] * (1 - u[j] + k) + M[k + 1]["B"][j] * (u[j] - k))
+    return out * s7.F["rep_n"] ** np.clip((t + 0.5 - 6) / 9, 0, 1)
+idx = lambda s, ps: np.mean([logged(t) if s == "itrc" else M[t][KEY[s]] for p in ps for t in tidx(p)], axis=0)
 FULL = lambda p: 91.25 if "Q" in p else 30.4
 OBS, PART = {}, set()
 with open(os.path.join(HERE, "observations.csv")) as fh:
@@ -83,7 +92,7 @@ show = lambda q: f"{np.exp(q[49]):8,.0f} ({np.exp(q[9]):,.0f}-{np.exp(q[89]):,.0
 R = s7.R["per"]["cal"]
 TRAIN = [(R["Ez"], 1.375, 0.15), (R["Ek"], 2.80, 0.25), 
          *[(s7.R["per"][k]["found"], o, 0.20) for k, o in (("q1", 1.26), ("q2", 1.72), ("ja", 2.74))],
-         (s7.breach(R, s7.go_y), 1803 / (3321 / 2), 0.08)]        # breaches: first half of 2026 only
+         (s7.notices(range(6, 9)), 774 / 830.25, 0.13), (s7.notices(range(9, 12)), 1029 / 830.25, 0.13)]
 Wb = weights(TRAIN)
 JA = [f"2026-{m:02d}" for m in range(1, 9)]
 TEST = [f"2026-{m:02d}" for m in range(9, 13)]
